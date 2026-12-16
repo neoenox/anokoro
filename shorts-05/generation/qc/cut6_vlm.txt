@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a child sitting at a wooden desk in a warmly lit room, likely a home office or study. The child, wearing a striped t-shirt and denim shorts, is looking at papers. On the desk: a CRT monitor (with a bulky frame), a matching CRT-style keyboard, a white mouse, and a white printer. Behind the desk is a bookshelf with books and a small figurine. A window with beige curtains is visible to the right.\n\n3) No clearly modern objects. The monitor, keyboard, and printer are CRT-style, typical of the late 1990s to early 2000s, not modern flat-screen or laptop devices.\n\n4) No physical damage or distortion. All objects are intact, and the child’s limbs and hands are properly formed without merging or floating.",
+  "tokens": 193,
+  "seconds": 14.219000000011874
+ }
+]

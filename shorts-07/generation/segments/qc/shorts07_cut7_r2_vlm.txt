@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and a CRT television on a wooden stand. A child with short dark hair, wearing a white long-sleeved shirt and dark pants, sits cross-legged on a patterned cushion. On the table is a black electronic device (possibly a game console or media player) and a small tray with a piece of food. A framed photo and a potted plant sit on the TV stand. The room has a window with patterned curtains and an air conditioner mounted on the wall.\n\n3) The CRT television is a clearly modern object from the 1980s–2000s, but no smartphones, tablets, or touchscreen devices are visible. The black electronic device on the table is likely a vintage console or media player, not a modern touchscreen device.\n\n4) No objects are visibly broken or distorted. The CRT screen is off, and the room appears clean and undisturbed.",
+  "tokens": 224,
+  "seconds": 14.969000000040978
+ }
+]

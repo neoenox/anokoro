@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a red vertical banner with Japanese characters (likely “きんぴら” or similar) and a small white sign with Japanese text are visible. The sign reads “きんぴら” and “お好み焼き” (kinnpira, okonomiyaki).\n\n2) The scene is a quiet, dimly lit Japanese street at dusk. A shop with a lit entrance and awning is visible, with a bicycle parked nearby. The buildings are traditional with tiled roofs and wooden facades. No people or clothing are visible.\n\n3) No clearly modern objects are visible — no smartphones, tablets, digital signage, or touchscreen devices.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 147,
+  "seconds": 10.90700000000652
+ }
+]

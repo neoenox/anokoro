@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Chinese characters are visible on signs and a small sign on the counter, but no English text, numbers, or logos.\n\n2) A young boy with short dark hair, wearing a navy blue sweater and grey shorts, stands at a counter in what appears to be a Japanese convenience store or small shop. Behind him are shelves with magazines and newspapers. A cash register and a small sign with Japanese text are on the counter.\n\n3) Yes — a smartphone is visible on the counter, and a cash register is present.\n\n4) No — no physical damage or distortion is visible.",
+  "tokens": 120,
+  "seconds": 9.061999999976251
+ }
+]

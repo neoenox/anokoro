@@ -1,0 +1,77 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "av-zoFBTkL0pPGlPEF1uUu4rkQw",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "xxTzilDaTyrGZlR6-boJ42klybw",
+      "id": "swJptCdcgLM",
+      "snippet": {
+        "publishedAt": "2026-12-03T08:38:27Z",
+        "channelId": "UCBQ8nx5q0_P9NrtStUkSTEg",
+        "title": "商店街へ、買い物に行く午後｜1985年ごろのイメージ｜あのころ。",
+        "description": "同じ商店街の同じ構図を、1985年・1995年・2005年で比べてみました。\n買い物かご、紙包み、ビニール袋、手提げ袋。店先の小さな違いだけが、静かに変わっていきます。\n\nナレーション・会話はありません。BGMは魔王魂「ピアノ20（移りゆく景色）」を使用しています。\nhttps://maou.audio/bgm_piano20/\n\nこの映像はAI（H3）で生成したものです。舞台「桜木商店街」および登場する人物・店舗・商品は架空のもので、実在の場所・人物・商品とは関係ありません。\n音楽：魔王魂",
+        "thumbnails": {
+          "default": {
+            "url": "https://i9.ytimg.com/vi/swJptCdcgLM/default.jpg?sqp=CODVxNgG&rs=AOn4CLAegdBqQrM-UiXeSOSH3awkqmnhdg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i9.ytimg.com/vi/swJptCdcgLM/mqdefault.jpg?sqp=CODVxNgG&rs=AOn4CLAQ46GMVDl-56h8p2LhoEjmJIXChw",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i9.ytimg.com/vi/swJptCdcgLM/hqdefault.jpg?sqp=CODVxNgG&rs=AOn4CLB31hJWGjayQYJJKf9Pzn12pH9gDA",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i9.ytimg.com/vi/swJptCdcgLM/sddefault.jpg?sqp=CODVxNgG&rs=AOn4CLB4yzV_tA2E4JswrVOAnpV4y1TVaQ",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i9.ytimg.com/vi/swJptCdcgLM/maxresdefault.jpg?sqp=CODVxNgG&rs=AOn4CLCzIatwOcNvHNLKB_SuzfTZjoPkjA",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "あのころ。",
+        "tags": [
+          "1985",
+          "1995",
+          "2005",
+          "AI生成",
+          "Shorts",
+          "あのころ",
+          "商店街",
+          "平成",
+          "昭和",
+          "買い物"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "localized": {
+          "title": "商店街へ、買い物に行く午後｜1985年ごろのイメージ｜あのころ。",
+          "description": "同じ商店街の同じ構図を、1985年・1995年・2005年で比べてみました。\n買い物かご、紙包み、ビニール袋、手提げ袋。店先の小さな違いだけが、静かに変わっていきます。\n\nナレーション・会話はありません。BGMは魔王魂「ピアノ20（移りゆく景色）」を使用しています。\nhttps://maou.audio/bgm_piano20/\n\nこの映像はAI（H3）で生成したものです。舞台「桜木商店街」および登場する人物・店舗・商品は架空のもので、実在の場所・人物・商品とは関係ありません。\n音楽：魔王魂"
+        }
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-04T12:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young child in a school uniform (white short-sleeved shirt with red trim, dark skirt, white socks, and white shoes) standing outdoors beside a large white refrigerator-like machine. The child has a blue backpack with a small red logo or patch. The setting is a paved area next to a building with glass doors and windows, with a row of parked bicycles along a tree-lined street in the background. The lighting suggests late afternoon or early evening.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) The refrigerator-like machine appears intact, with no visible physical damage or distortion. The child’s backpack and uniform are also undamaged.",
+  "tokens": 170,
+  "seconds": 15.468999999997322
+ }
+]

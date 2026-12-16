@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a close-up of a hand holding a beige, vintage-style telephone receiver. The hand has neatly trimmed nails and is gripping the receiver near the base, which has a speaker grille and a small slot for a cord. The coiled cord is also beige and extends downward. The background is a plain, light-colored wall. There is no visible clothing, bag, or other machines or shops.\n\n3) No clearly modern objects are visible. The telephone is distinctly vintage, with a plastic, non-digital design.\n\n4) There is no visible physical damage or distortion to the telephone or the hand holding it. The image is clear and well-focused.",
+  "tokens": 158,
+  "seconds": 19.67200000002049
+ }
+]

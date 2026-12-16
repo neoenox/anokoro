@@ -1,0 +1,21 @@
+# Credentials / tokens
+secrets/
+*token*.json
+client_secret.json
+
+# Media binaries (large; not committed to a public repo)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.raw
+*.rgb
+*.npy
+
+# Caches
+__pycache__/
+*.pyc
+.ruff_cache/

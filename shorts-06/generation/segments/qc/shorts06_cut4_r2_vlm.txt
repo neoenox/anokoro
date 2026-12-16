@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a person’s torso and hands holding a small, beige, retro-style handheld device (possibly a vintage game console or radio). The person is wearing a plain white t-shirt and blue denim jeans with visible stitching, belt loops, and a silver button. No bag or shop is visible.\n\n3) No clearly modern objects are visible. The handheld device appears vintage.\n\n4) No physical damage or distortion is visible on the device or clothing.",
+  "tokens": 116,
+  "seconds": 8.889999999955762
+ }
+]

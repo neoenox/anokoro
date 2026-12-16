@@ -1,0 +1,682 @@
+2026-12-03T10:29:21.3833866+09:00 v2 waiting for generation
+2026-12-03T11:35:24.9980196+09:00 v2 generation complete, building
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\1a8a44f80b6942d6bb334206be448721\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1102 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 957 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 134 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 00000218adbcab00] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 00000218adbcab00] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 00000218adbcab00] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    5 fps=0.0 q=24.0 size=     256KiB time=00:00:00.10 bitrate=20975.4kbits/s speed=0.191x elapsed=0:00:00.52    
+frame=   43 fps= 41 q=24.0 size=     768KiB time=00:00:01.36 bitrate=4603.8kbits/s speed=1.32x elapsed=0:00:01.03    
+[out#0/mp4 @ 00000218abc95ac0] video:1224KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.124859%
+frame=   60 fps= 50 q=-1.0 Lsize=    1226KiB time=00:00:01.93 bitrate=5193.0kbits/s speed=1.63x elapsed=0:00:01.18    
+[libx264 @ 00000218adbcab00] frame I:1     Avg QP:16.68  size:260030
+[libx264 @ 00000218adbcab00] frame P:22    Avg QP:18.13  size: 42406
+[libx264 @ 00000218adbcab00] frame B:37    Avg QP:21.78  size:  1615
+[libx264 @ 00000218adbcab00] consecutive B-frames: 10.0% 20.0% 10.0% 60.0%
+[libx264 @ 00000218adbcab00] mb I  I16..4:  2.6% 80.7% 16.8%
+[libx264 @ 00000218adbcab00] mb P  I16..4:  0.1%  1.1%  0.2%  P16..4: 38.5% 18.1% 10.0%  0.0%  0.0%    skip:31.9%
+[libx264 @ 00000218adbcab00] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8: 18.5%  0.2%  0.0%  direct: 0.4%  skip:80.9%  L0:44.3% L1:53.6% BI: 2.1%
+[libx264 @ 00000218adbcab00] 8x8 transform intra:80.6% inter:64.1%
+[libx264 @ 00000218adbcab00] coded y,uvDC,uvAC intra: 88.9% 84.5% 59.1% inter: 13.7% 15.1% 0.6%
+[libx264 @ 00000218adbcab00] i16 v,h,dc,p: 19% 38% 10% 33%
+[libx264 @ 00000218adbcab00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 16% 25% 10%  5%  7%  8% 10%  8% 11%
+[libx264 @ 00000218adbcab00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 24%  9%  4%  9%  8% 12%  5%  7%
+[libx264 @ 00000218adbcab00] i8c dc,h,v,p: 34% 36% 20%  9%
+[libx264 @ 00000218adbcab00] Weighted P-Frames: Y:13.6% UV:4.5%
+[libx264 @ 00000218adbcab00] ref P L0: 76.3% 12.9%  7.7%  2.6%  0.5%
+[libx264 @ 00000218adbcab00] ref B L0: 91.1%  8.3%  0.6%
+[libx264 @ 00000218adbcab00] ref B L1: 97.3%  2.7%
+[libx264 @ 00000218adbcab00] kb/s:5010.88
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\67e7ac480b2e4969bc1c158c2d9381c2\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1274 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1137 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000002354ea68480] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002354ea68480] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000002354ea68480] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    5 fps=0.0 q=24.0 size=       0KiB time=00:00:00.10 bitrate=   3.8kbits/s speed=0.194x elapsed=0:00:00.51    
+frame=   39 fps= 38 q=24.0 size=     768KiB time=00:00:01.23 bitrate=5101.5kbits/s speed= 1.2x elapsed=0:00:01.02    
+frame=   64 fps= 41 q=24.0 size=    1280KiB time=00:00:02.06 bitrate=5073.9kbits/s speed=1.34x elapsed=0:00:01.54    
+frame=   86 fps= 42 q=24.0 size=    1792KiB time=00:00:02.80 bitrate=5243.0kbits/s speed=1.35x elapsed=0:00:02.06    
+frame=  120 fps= 47 q=24.0 size=    2560KiB time=00:00:03.93 bitrate=5331.8kbits/s speed=1.53x elapsed=0:00:02.57    
+[out#0/mp4 @ 000002354e9e4cc0] video:3461KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.075418%
+frame=  150 fps= 50 q=-1.0 Lsize=    3464KiB time=00:00:04.93 bitrate=5751.7kbits/s speed=1.66x elapsed=0:00:02.97    
+[libx264 @ 000002354ea68480] frame I:1     Avg QP:17.45  size:181581
+[libx264 @ 000002354ea68480] frame P:41    Avg QP:18.31  size: 60338
+[libx264 @ 000002354ea68480] frame B:108   Avg QP:22.45  size:  8223
+[libx264 @ 000002354ea68480] consecutive B-frames:  0.7%  8.0%  6.0% 85.3%
+[libx264 @ 000002354ea68480] mb I  I16..4:  3.6% 84.8% 11.6%
+[libx264 @ 000002354ea68480] mb P  I16..4:  0.6%  7.0%  0.8%  P16..4: 41.6% 27.9% 10.5%  0.0%  0.0%    skip:11.5%
+[libx264 @ 000002354ea68480] mb B  I16..4:  0.0%  0.2%  0.0%  B16..8: 31.4%  3.2%  0.5%  direct: 1.8%  skip:62.9%  L0:43.7% L1:46.4% BI: 9.8%
+[libx264 @ 000002354ea68480] 8x8 transform intra:82.9% inter:73.9%
+[libx264 @ 000002354ea68480] coded y,uvDC,uvAC intra: 85.2% 85.4% 47.0% inter: 16.4% 17.7% 0.6%
+[libx264 @ 000002354ea68480] i16 v,h,dc,p: 21% 34%  4% 41%
+[libx264 @ 000002354ea68480] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 19%  8%  3%  5%  9%  7%  8%  7%
+[libx264 @ 000002354ea68480] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 24%  9%  3%  8% 10%  8%  5%  4%
+[libx264 @ 000002354ea68480] i8c dc,h,v,p: 35% 27% 25% 13%
+[libx264 @ 000002354ea68480] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000002354ea68480] ref P L0: 55.7% 24.3% 17.1%  2.8%
+[libx264 @ 000002354ea68480] ref B L0: 91.4%  7.6%  1.0%
+[libx264 @ 000002354ea68480] ref B L1: 97.9%  2.1%
+[libx264 @ 000002354ea68480] kb/s:5669.67
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\f04c0393d5f84a0184389365e08fbe29\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1104 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 964 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 130 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001770d251b40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001770d251b40] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001770d251b40] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut3.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    1 fps=0.0 q=24.0 size=       0KiB time=-00:00:00.03 bitrate=N/A speed=N/A elapsed=0:00:00.52    
+frame=   24 fps= 23 q=24.0 size=     512KiB time=00:00:00.73 bitrate=5720.0kbits/s speed=0.706x elapsed=0:00:01.03    
+frame=   54 fps= 35 q=24.0 size=    1280KiB time=00:00:01.73 bitrate=6049.7kbits/s speed=1.12x elapsed=0:00:01.55    
+frame=   83 fps= 40 q=24.0 size=    1792KiB time=00:00:02.70 bitrate=5437.2kbits/s speed=1.31x elapsed=0:00:02.06    
+frame=  112 fps= 43 q=24.0 size=    2304KiB time=00:00:03.66 bitrate=5147.7kbits/s speed=1.42x elapsed=0:00:02.58    
+frame=  148 fps= 48 q=-1.0 size=    3072KiB time=00:00:04.86 bitrate=5171.1kbits/s speed=1.57x elapsed=0:00:03.09    
+[out#0/mp4 @ 000001770b1b6d40] video:3303KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.078901%
+frame=  150 fps= 48 q=-1.0 Lsize=    3306KiB time=00:00:04.93 bitrate=5489.8kbits/s speed=1.58x elapsed=0:00:03.11    
+[libx264 @ 000001770d251b40] frame I:1     Avg QP:18.03  size: 89142
+[libx264 @ 000001770d251b40] frame P:42    Avg QP:17.90  size: 44906
+[libx264 @ 000001770d251b40] frame B:107   Avg QP:19.59  size: 13148
+[libx264 @ 000001770d251b40] consecutive B-frames:  0.7%  9.3% 10.0% 80.0%
+[libx264 @ 000001770d251b40] mb I  I16..4: 11.8% 80.0%  8.2%
+[libx264 @ 000001770d251b40] mb P  I16..4:  6.3% 18.3%  1.5%  P16..4: 44.2% 16.4%  4.7%  0.0%  0.0%    skip: 8.7%
+[libx264 @ 000001770d251b40] mb B  I16..4:  0.7%  1.7%  0.1%  B16..8: 35.7%  4.7%  0.5%  direct: 3.5%  skip:53.1%  L0:45.3% L1:47.2% BI: 7.5%
+[libx264 @ 000001770d251b40] 8x8 transform intra:70.5% inter:84.2%
+[libx264 @ 000001770d251b40] coded y,uvDC,uvAC intra: 52.0% 74.8% 29.4% inter: 14.9% 21.4% 0.4%
+[libx264 @ 000001770d251b40] i16 v,h,dc,p: 12% 27%  6% 54%
+[libx264 @ 000001770d251b40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 28% 19%  4%  7%  6%  9%  4%  8%
+[libx264 @ 000001770d251b40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 30% 18%  3%  8%  5%  7%  2%  2%
+[libx264 @ 000001770d251b40] i8c dc,h,v,p: 44% 32% 14% 10%
+[libx264 @ 000001770d251b40] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001770d251b40] ref P L0: 58.6%  8.4% 25.1%  7.9%
+[libx264 @ 000001770d251b40] ref B L0: 87.6% 10.3%  2.1%
+[libx264 @ 000001770d251b40] ref B L1: 96.0%  4.0%
+[libx264 @ 000001770d251b40] kb/s:5411.23
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\9c7c731a25ca4204a204d5369f149a57\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1128 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 987 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 130 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001415bdfb700] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001415bdfb700] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001415bdfb700] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut4.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    5 fps=0.0 q=24.0 size=       0KiB time=00:00:00.10 bitrate=   3.8kbits/s speed=0.192x elapsed=0:00:00.52    
+frame=   44 fps= 42 q=24.0 size=     768KiB time=00:00:01.40 bitrate=4494.2kbits/s speed=1.35x elapsed=0:00:01.03    
+frame=   72 fps= 46 q=24.0 size=    1280KiB time=00:00:02.33 bitrate=4494.1kbits/s speed=1.48x elapsed=0:00:01.57    
+frame=   99 fps= 48 q=24.0 size=    1792KiB time=00:00:03.23 bitrate=4540.3kbits/s speed=1.56x elapsed=0:00:02.07    
+frame=  126 fps= 47 q=24.0 size=    2304KiB time=00:00:04.13 bitrate=4566.5kbits/s speed=1.56x elapsed=0:00:02.65    
+[out#0/mp4 @ 000001415bd54800] video:3074KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.085036%
+frame=  150 fps= 50 q=-1.0 Lsize=    3077KiB time=00:00:04.93 bitrate=5109.3kbits/s speed=1.64x elapsed=0:00:03.00    
+[libx264 @ 000001415bdfb700] frame I:1     Avg QP:16.66  size:168508
+[libx264 @ 000001415bdfb700] frame P:44    Avg QP:17.77  size: 51882
+[libx264 @ 000001415bdfb700] frame B:105   Avg QP:22.01  size:  6630
+[libx264 @ 000001415bdfb700] consecutive B-frames:  1.3% 13.3%  8.0% 77.3%
+[libx264 @ 000001415bdfb700] mb I  I16..4:  3.1% 87.2%  9.7%
+[libx264 @ 000001415bdfb700] mb P  I16..4:  0.5%  5.6%  0.6%  P16..4: 39.8% 25.2%  9.7%  0.0%  0.0%    skip:18.6%
+[libx264 @ 000001415bdfb700] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8: 29.1%  2.3%  0.4%  direct: 1.4%  skip:66.7%  L0:41.9% L1:50.1% BI: 8.0%
+[libx264 @ 000001415bdfb700] 8x8 transform intra:85.0% inter:72.3%
+[libx264 @ 000001415bdfb700] coded y,uvDC,uvAC intra: 86.1% 82.5% 42.9% inter: 14.5% 15.1% 0.6%
+[libx264 @ 000001415bdfb700] i16 v,h,dc,p: 26% 14%  4% 56%
+[libx264 @ 000001415bdfb700] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 14% 10%  3%  7% 13%  7%  8%  7%
+[libx264 @ 000001415bdfb700] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 17% 10%  3% 10% 13%  7%  5%  3%
+[libx264 @ 000001415bdfb700] i8c dc,h,v,p: 39% 19% 29% 13%
+[libx264 @ 000001415bdfb700] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001415bdfb700] ref P L0: 59.5% 21.0% 15.8%  3.8%
+[libx264 @ 000001415bdfb700] ref B L0: 91.3%  7.7%  0.9%
+[libx264 @ 000001415bdfb700] ref B L1: 97.5%  2.5%
+[libx264 @ 000001415bdfb700] kb/s:5035.83
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\f3c41a625964419a8f877c8275bb3846\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 830 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 688 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 131 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 00000227ae8ba880] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 00000227ae8ba880] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 00000227ae8ba880] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut5.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.52    
+frame=   21 fps= 20 q=24.0 size=     256KiB time=00:00:00.63 bitrate=3311.9kbits/s speed=0.611x elapsed=0:00:01.03    
+frame=   49 fps= 31 q=24.0 size=     768KiB time=00:00:01.56 bitrate=4016.1kbits/s speed=0.985x elapsed=0:00:01.59    
+frame=   67 fps= 32 q=24.0 size=    1280KiB time=00:00:02.16 bitrate=4839.8kbits/s speed=1.02x elapsed=0:00:02.11    
+frame=   92 fps= 35 q=24.0 size=    1536KiB time=00:00:03.00 bitrate=4194.4kbits/s speed=1.14x elapsed=0:00:02.63    
+frame=  125 fps= 40 q=24.0 size=    2304KiB time=00:00:04.10 bitrate=4603.6kbits/s speed=1.31x elapsed=0:00:03.13    
+[out#0/mp4 @ 00000227ae827580] video:2720KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.096126%
+frame=  150 fps= 43 q=-1.0 Lsize=    2722KiB time=00:00:04.93 bitrate=4520.4kbits/s speed= 1.4x elapsed=0:00:03.51    
+[libx264 @ 00000227ae8ba880] frame I:1     Avg QP:17.47  size: 95027
+[libx264 @ 00000227ae8ba880] frame P:44    Avg QP:18.28  size: 39186
+[libx264 @ 00000227ae8ba880] frame B:105   Avg QP:20.50  size:  9190
+[libx264 @ 00000227ae8ba880] consecutive B-frames:  1.3% 14.7%  4.0% 80.0%
+[libx264 @ 00000227ae8ba880] mb I  I16..4: 11.8% 79.4%  8.8%
+[libx264 @ 00000227ae8ba880] mb P  I16..4:  2.4%  6.3%  0.5%  P16..4: 54.0% 18.8%  6.2%  0.0%  0.0%    skip:11.9%
+[libx264 @ 00000227ae8ba880] mb B  I16..4:  0.1%  0.2%  0.0%  B16..8: 33.0%  2.8%  0.3%  direct: 2.7%  skip:60.8%  L0:46.0% L1:46.7% BI: 7.3%
+[libx264 @ 00000227ae8ba880] 8x8 transform intra:70.3% inter:84.5%
+[libx264 @ 00000227ae8ba880] coded y,uvDC,uvAC intra: 61.1% 80.7% 38.3% inter: 13.8% 23.1% 0.5%
+[libx264 @ 00000227ae8ba880] i16 v,h,dc,p:  5% 18%  4% 74%
+[libx264 @ 00000227ae8ba880] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 25% 14%  6%  8%  7% 13%  7%  7%
+[libx264 @ 00000227ae8ba880] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 29% 14%  4% 11%  6% 10%  3%  3%
+[libx264 @ 00000227ae8ba880] i8c dc,h,v,p: 43% 26% 13% 18%
+[libx264 @ 00000227ae8ba880] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 00000227ae8ba880] ref P L0: 63.7%  8.1% 21.3%  6.8%
+[libx264 @ 00000227ae8ba880] ref B L0: 91.0%  7.6%  1.4%
+[libx264 @ 00000227ae8ba880] ref B L1: 96.7%  3.3%
+[libx264 @ 00000227ae8ba880] kb/s:4454.71
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\82e1e2c8d7314796a3a8c21359d6e9a7\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1136 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 998 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000017cb5e5a480] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000017cb5e5a480] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000017cb5e5a480] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut6.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    1 fps=0.0 q=24.0 size=       0KiB time=-00:00:00.03 bitrate=N/A speed=N/A elapsed=0:00:00.52    
+frame=   25 fps= 24 q=24.0 size=     512KiB time=00:00:00.76 bitrate=5471.3kbits/s speed=0.734x elapsed=0:00:01.04    
+frame=   51 fps= 33 q=24.0 size=    1024KiB time=00:00:01.63 bitrate=5136.1kbits/s speed=1.05x elapsed=0:00:01.56    
+frame=   79 fps= 38 q=24.0 size=    1536KiB time=00:00:02.56 bitrate=4902.6kbits/s speed=1.23x elapsed=0:00:02.08    
+frame=  108 fps= 42 q=24.0 size=    2304KiB time=00:00:03.53 bitrate=5341.9kbits/s speed=1.36x elapsed=0:00:02.59    
+frame=  129 fps= 41 q=24.0 size=    2560KiB time=00:00:04.23 bitrate=4954.0kbits/s speed=1.36x elapsed=0:00:03.11    
+[out#0/mp4 @ 0000017cb5dd7f40] video:3237KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.079685%
+frame=  150 fps= 44 q=-1.0 Lsize=    3239KiB time=00:00:04.93 bitrate=5378.8kbits/s speed=1.44x elapsed=0:00:03.43    
+[libx264 @ 0000017cb5e5a480] frame I:1     Avg QP:17.30  size:140078
+[libx264 @ 0000017cb5e5a480] frame P:40    Avg QP:18.22  size: 55042
+[libx264 @ 0000017cb5e5a480] frame B:109   Avg QP:21.74  size:  8916
+[libx264 @ 0000017cb5e5a480] consecutive B-frames:  0.7%  2.7% 14.0% 82.7%
+[libx264 @ 0000017cb5e5a480] mb I  I16..4:  4.3% 84.4% 11.3%
+[libx264 @ 0000017cb5e5a480] mb P  I16..4:  1.8% 10.7%  1.0%  P16..4: 43.3% 24.9%  8.3%  0.0%  0.0%    skip:10.0%
+[libx264 @ 0000017cb5e5a480] mb B  I16..4:  0.1%  0.2%  0.0%  B16..8: 32.6%  3.4%  0.5%  direct: 2.1%  skip:61.0%  L0:42.2% L1:48.7% BI: 9.1%
+[libx264 @ 0000017cb5e5a480] 8x8 transform intra:79.4% inter:76.2%
+[libx264 @ 0000017cb5e5a480] coded y,uvDC,uvAC intra: 74.3% 78.8% 35.4% inter: 15.5% 17.6% 0.3%
+[libx264 @ 0000017cb5e5a480] i16 v,h,dc,p: 22%  8%  4% 66%
+[libx264 @ 0000017cb5e5a480] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 14% 11%  4%  7% 12%  7%  9%  6%
+[libx264 @ 0000017cb5e5a480] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 33% 17% 11%  4%  9% 11%  7%  5%  3%
+[libx264 @ 0000017cb5e5a480] i8c dc,h,v,p: 42% 16% 32% 11%
+[libx264 @ 0000017cb5e5a480] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000017cb5e5a480] ref P L0: 57.2% 20.0% 19.2%  3.5%
+[libx264 @ 0000017cb5e5a480] ref B L0: 90.5%  8.6%  1.0%
+[libx264 @ 0000017cb5e5a480] ref B L1: 97.0%  3.0%
+[libx264 @ 0000017cb5e5a480] kb/s:5301.80
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\768b1872f17b4b498bbad5f7e5e5ecae\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 934 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 796 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000014975dd4d40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000014975dd4d40] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000014975dd4d40] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut7.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    1 fps=0.0 q=24.0 size=       0KiB time=-00:00:00.03 bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=   27 fps= 26 q=24.0 size=     512KiB time=00:00:00.83 bitrate=5033.6kbits/s speed=0.792x elapsed=0:00:01.05    
+frame=   49 fps= 31 q=24.0 size=    1024KiB time=00:00:01.56 bitrate=5354.7kbits/s speed=0.978x elapsed=0:00:01.60    
+frame=   71 fps= 34 q=24.0 size=    1536KiB time=00:00:02.30 bitrate=5471.0kbits/s speed=1.09x elapsed=0:00:02.11    
+frame=   95 fps= 35 q=24.0 size=    1792KiB time=00:00:03.10 bitrate=4735.6kbits/s speed=1.15x elapsed=0:00:02.69    
+frame=  111 fps= 35 q=24.0 size=    2048KiB time=00:00:03.63 bitrate=4617.7kbits/s speed=1.13x elapsed=0:00:03.20    
+frame=  141 fps= 38 q=-1.0 size=    2560KiB time=00:00:04.63 bitrate=4526.3kbits/s speed=1.24x elapsed=0:00:03.73    
+[out#0/mp4 @ 0000014975d56280] video:2727KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.094133%
+frame=  150 fps= 40 q=-1.0 Lsize=    2730KiB time=00:00:04.93 bitrate=4533.2kbits/s speed= 1.3x elapsed=0:00:03.79    
+[libx264 @ 0000014975dd4d40] frame I:1     Avg QP:17.79  size:127549
+[libx264 @ 0000014975dd4d40] frame P:41    Avg QP:18.06  size: 45814
+[libx264 @ 0000014975dd4d40] frame B:108   Avg QP:21.10  size:  7280
+[libx264 @ 0000014975dd4d40] consecutive B-frames:  1.3%  2.7% 16.0% 80.0%
+[libx264 @ 0000014975dd4d40] mb I  I16..4: 12.1% 76.3% 11.6%
+[libx264 @ 0000014975dd4d40] mb P  I16..4:  1.6%  5.5%  0.7%  P16..4: 49.5% 21.8%  8.2%  0.0%  0.0%    skip:12.8%
+[libx264 @ 0000014975dd4d40] mb B  I16..4:  0.1%  0.4%  0.0%  B16..8: 33.9%  2.0%  0.2%  direct: 1.2%  skip:62.1%  L0:43.4% L1:47.9% BI: 8.7%
+[libx264 @ 0000014975dd4d40] 8x8 transform intra:72.5% inter:81.4%
+[libx264 @ 0000014975dd4d40] coded y,uvDC,uvAC intra: 63.5% 79.4% 44.6% inter: 12.6% 17.3% 0.7%
+[libx264 @ 0000014975dd4d40] i16 v,h,dc,p: 36% 16%  6% 42%
+[libx264 @ 0000014975dd4d40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 20% 14%  4%  5%  6%  8%  7%  5%
+[libx264 @ 0000014975dd4d40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 36% 21% 15%  3%  6%  6%  6%  4%  2%
+[libx264 @ 0000014975dd4d40] i8c dc,h,v,p: 37% 21% 29% 12%
+[libx264 @ 0000014975dd4d40] Weighted P-Frames: Y:2.4% UV:0.0%
+[libx264 @ 0000014975dd4d40] ref P L0: 51.9% 11.7% 30.4%  5.9%  0.1%
+[libx264 @ 0000014975dd4d40] ref B L0: 87.5% 10.9%  1.6%
+[libx264 @ 0000014975dd4d40] ref B L1: 96.0%  4.0%
+[libx264 @ 0000014975dd4d40] kb/s:4467.47
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\FreeVideo\runtime\ComfyUI\output\FreeVideo\2026-12-03\d83e3b644c3a4842a18f480b86432d2d\video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1175 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1038 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000018b34c9eb40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000018b34c9eb40] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000018b34c9eb40] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\segments\cut8.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    prompt          : {"1": {"class_type": "FreeVideoGenerate", "inputs": {"text": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Calm, observational camera. No narration. No dialogue. 
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=   21 fps= 20 q=24.0 size=     512KiB time=00:00:00.63 bitrate=6623.2kbits/s speed=0.613x elapsed=0:00:01.03    
+frame=   41 fps= 26 q=24.0 size=     768KiB time=00:00:01.30 bitrate=4839.9kbits/s speed=0.826x elapsed=0:00:01.57    
+frame=   57 fps= 27 q=24.0 size=    1280KiB time=00:00:01.83 bitrate=5719.7kbits/s speed=0.877x elapsed=0:00:02.08    
+frame=   85 fps= 33 q=24.0 size=    1792KiB time=00:00:02.76 bitrate=5306.2kbits/s speed=1.06x elapsed=0:00:02.60    
+frame=  107 fps= 34 q=24.0 size=    2304KiB time=00:00:03.50 bitrate=5392.8kbits/s speed=1.12x elapsed=0:00:03.13    
+frame=  117 fps= 32 q=24.0 size=    2560KiB time=00:00:03.83 bitrate=5470.9kbits/s speed=1.05x elapsed=0:00:03.64    
+frame=  147 fps= 35 q=24.0 size=    3328KiB time=00:00:04.83 bitrate=5640.7kbits/s speed=1.16x elapsed=0:00:04.16    
+[out#0/mp4 @ 0000018b32ce6700] video:3577KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.083348%
+frame=  180 fps= 42 q=-1.0 Lsize=    3580KiB time=00:00:05.93 bitrate=4943.0kbits/s speed=1.38x elapsed=0:00:04.30    
+[libx264 @ 0000018b34c9eb40] frame I:1     Avg QP:16.86  size:142175
+[libx264 @ 0000018b34c9eb40] frame P:54    Avg QP:16.98  size: 49771
+[libx264 @ 0000018b34c9eb40] frame B:125   Avg QP:21.69  size:  6660
+[libx264 @ 0000018b34c9eb40] consecutive B-frames:  1.1% 17.8%  3.3% 77.8%
+[libx264 @ 0000018b34c9eb40] mb I  I16..4:  4.8% 84.1% 11.2%
+[libx264 @ 0000018b34c9eb40] mb P  I16..4:  0.5%  6.8%  0.7%  P16..4: 30.9% 20.5%  8.1%  0.0%  0.0%    skip:32.5%
+[libx264 @ 0000018b34c9eb40] mb B  I16..4:  0.0%  0.1%  0.0%  B16..8: 21.9%  3.1%  0.5%  direct: 1.9%  skip:72.4%  L0:44.3% L1:41.7% BI:13.9%
+[libx264 @ 0000018b34c9eb40] 8x8 transform intra:84.3% inter:70.1%
+[libx264 @ 0000018b34c9eb40] coded y,uvDC,uvAC intra: 81.1% 68.3% 28.0% inter: 13.8% 12.2% 0.4%
+[libx264 @ 0000018b34c9eb40] i16 v,h,dc,p: 15% 48%  6% 31%
+[libx264 @ 0000018b34c9eb40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 23% 11%  8% 11%  5% 15%  7% 10%
+[libx264 @ 0000018b34c9eb40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 26% 13%  5% 14%  5% 11%  4%  4%
+[libx264 @ 0000018b34c9eb40] i8c dc,h,v,p: 50% 27% 17%  7%
+[libx264 @ 0000018b34c9eb40] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000018b34c9eb40] ref P L0: 62.1% 20.4% 13.4%  4.1%
+[libx264 @ 0000018b34c9eb40] ref B L0: 93.2%  6.3%  0.6%
+[libx264 @ 0000018b34c9eb40] ref B L1: 98.4%  1.6%
+[libx264 @ 0000018b34c9eb40] kb/s:4883.04
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000251340dbe80] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from 'E:\syowa\anokoro\shorts-02\generation\segments\list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 5013 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5013 kb/s, 30 fps, 30 tbr, 15360 tbn
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\base.mp4':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, q=2-31, 5013 kb/s, 30 fps, 30 tbr, 15360 tbn
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.102 libx264
+Press [q] to stop, [?] for help
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000002513410b940] Auto-inserting h264_mp4toannexb bitstream filter
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000251340dcbc0] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 1 times
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000251365dd080] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 3 times
+[out#0/mp4 @ 0000025134055780] video:23324KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.061247%
+frame= 1140 fps=0.0 q=-1.0 Lsize=   23338KiB time=00:00:37.93 bitrate=5040.1kbits/s speed= 192x elapsed=0:00:00.19    
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\syowa\anokoro\shorts-02\generation\base.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 5031 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5028 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.102 libx264
+Input #1, png_pipe, from 'E:\syowa\anokoro\shorts-02\generation\overlays\opening.png':
+  Duration: N/A, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1080x1920 [SAR 3779:3779 DAR 9:16], 25 fps, 25 tbr, 25 tbn
+Input #2, png_pipe, from 'E:\syowa\anokoro\shorts-02\generation\overlays\era1985.png':
+  Duration: N/A, bitrate: N/A
+  Stream #2:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1080x1920 [SAR 3779:3779 DAR 9:16], 25 fps, 25 tbr, 25 tbn
+Input #3, png_pipe, from 'E:\syowa\anokoro\shorts-02\generation\overlays\era1995.png':
+  Duration: N/A, bitrate: N/A
+  Stream #3:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1080x1920 [SAR 3779:3779 DAR 9:16], 25 fps, 25 tbr, 25 tbn
+Input #4, png_pipe, from 'E:\syowa\anokoro\shorts-02\generation\overlays\era2005.png':
+  Duration: N/A, bitrate: N/A
+  Stream #4:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1080x1920 [SAR 3779:3779 DAR 9:16], 25 fps, 25 tbr, 25 tbn
+Input #5, png_pipe, from 'E:\syowa\anokoro\shorts-02\generation\overlays\note.png':
+  Duration: N/A, bitrate: N/A
+  Stream #5:0: Video: png, rgba(pc, gbr/bt709/iec61966-2-1), 1080x1920 [SAR 3779:3779 DAR 9:16], 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 (h264) -> overlay
+  Stream #1:0 (png) -> overlay
+  Stream #2:0 (png) -> overlay
+  Stream #3:0 (png) -> overlay
+  Stream #4:0 (png) -> overlay
+  Stream #5:0 (png) -> overlay
+  overlay:default -> Stream #0:0 (libx264)
+Press [q] to stop, [?] for help
+[libx264 @ 000001ce50cbeb00] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001ce50cbeb00] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001ce50cbeb00] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\generation\video_noaudio.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    
+frame=   13 fps= 13 q=24.0 size=     256KiB time=00:00:00.40 bitrate=5243.8kbits/s speed=0.391x elapsed=0:00:01.02    
+frame=   45 fps= 29 q=24.0 size=     768KiB time=00:00:01.43 bitrate=4389.7kbits/s speed=0.928x elapsed=0:00:01.54    
+frame=   66 fps= 32 q=24.0 size=    1280KiB time=00:00:02.13 bitrate=4915.4kbits/s speed=1.02x elapsed=0:00:02.08    
+frame=   93 fps= 36 q=24.0 size=    1792KiB time=00:00:03.03 bitrate=4839.7kbits/s speed=1.17x elapsed=0:00:02.60    
+frame=  121 fps= 39 q=24.0 size=    2304KiB time=00:00:03.96 bitrate=4758.3kbits/s speed=1.27x elapsed=0:00:03.13    
+frame=  143 fps= 39 q=24.0 size=    2816KiB time=00:00:04.70 bitrate=4908.3kbits/s speed=1.29x elapsed=0:00:03.65    
+frame=  164 fps= 39 q=24.0 size=    3328KiB time=00:00:05.40 bitrate=5048.8kbits/s speed= 1.3x elapsed=0:00:04.16    
+frame=  186 fps= 40 q=24.0 size=    3840KiB time=00:00:06.13 bitrate=5129.0kbits/s speed=1.31x elapsed=0:00:04.67    
+frame=  207 fps= 40 q=24.0 size=    4352KiB time=00:00:06.83 bitrate=5217.4kbits/s speed=1.31x elapsed=0:00:05.19    
+frame=  230 fps= 40 q=24.0 size=    4864KiB time=00:00:07.60 bitrate=5242.9kbits/s speed=1.33x elapsed=0:00:05.72    
+frame=  242 fps= 39 q=24.0 size=    5376KiB time=00:00:08.00 bitrate=5505.1kbits/s speed=1.28x elapsed=0:00:06.24    
+frame=  264 fps= 39 q=24.0 size=    5888KiB time=00:00:08.73 bitrate=5523.1kbits/s speed=1.29x elapsed=0:00:06.76    
+frame=  286 fps= 39 q=24.0 size=    6144KiB time=00:00:09.46 bitrate=5316.8kbits/s speed= 1.3x elapsed=0:00:07.28    
+frame=  307 fps= 39 q=24.0 size=    6656KiB time=00:00:10.16 bitrate=5363.2kbits/s speed= 1.3x elapsed=0:00:07.80    
+frame=  327 fps= 39 q=24.0 size=    7168KiB time=00:00:10.83 bitrate=5420.4kbits/s speed= 1.3x elapsed=0:00:08.32    
+frame=  353 fps= 40 q=24.0 size=    7680KiB time=00:00:11.70 bitrate=5377.3kbits/s speed=1.32x elapsed=0:00:08.84    
+frame=  377 fps= 40 q=24.0 size=    8192KiB time=00:00:12.50 bitrate=5368.7kbits/s speed=1.34x elapsed=0:00:09.35    
+frame=  402 fps= 41 q=24.0 size=    8704KiB time=00:00:13.33 bitrate=5347.8kbits/s speed=1.35x elapsed=0:00:09.86    
+frame=  428 fps= 41 q=24.0 size=    8960KiB time=00:00:14.20 bitrate=5169.1kbits/s speed=1.37x elapsed=0:00:10.38    
+frame=  443 fps= 41 q=24.0 size=    9472KiB time=00:00:14.70 bitrate=5278.6kbits/s speed=1.35x elapsed=0:00:10.91    
+frame=  463 fps= 41 q=24.0 size=    9728KiB time=00:00:15.36 bitrate=5186.0kbits/s speed=1.34x elapsed=0:00:11.43    
+frame=  490 fps= 41 q=24.0 size=   10240KiB time=00:00:16.26 bitrate=5157.0kbits/s speed=1.36x elapsed=0:00:11.94    
+frame=  501 fps= 40 q=24.0 size=   10496KiB time=00:00:16.63 bitrate=5169.4kbits/s speed=1.33x elapsed=0:00:12.47    
+frame=  522 fps= 40 q=24.0 size=   11008KiB time=00:00:17.33 bitrate=5202.6kbits/s speed=1.33x elapsed=0:00:12.98    
+frame=  546 fps= 40 q=24.0 size=   11520KiB time=00:00:18.13 bitrate=5204.4kbits/s speed=1.34x elapsed=0:00:13.52    
+frame=  556 fps= 40 q=24.0 size=   11776KiB time=00:00:18.46 bitrate=5224.0kbits/s speed=1.31x elapsed=0:00:14.04    
+frame=  576 fps= 40 q=24.0 size=   12288KiB time=00:00:19.13 bitrate=5261.2kbits/s speed=1.31x elapsed=0:00:14.55    
+frame=  604 fps= 40 q=24.0 size=   12800KiB time=00:00:20.06 bitrate=5225.5kbits/s speed=1.33x elapsed=0:00:15.07    
+frame=  635 fps= 41 q=24.0 size=   13312KiB time=00:00:21.10 bitrate=5168.4kbits/s speed=1.35x elapsed=0:00:15.59    
+frame=  656 fps= 41 q=24.0 size=   13568KiB time=00:00:21.80 bitrate=5098.6kbits/s speed=1.35x elapsed=0:00:16.09    
+frame=  685 fps= 41 q=24.0 size=   14336KiB time=00:00:22.76 bitrate=5158.5kbits/s speed=1.37x elapsed=0:00:16.62    
+frame=  712 fps= 42 q=24.0 size=   14848KiB time=00:00:23.66 bitrate=5139.5kbits/s speed=1.38x elapsed=0:00:17.14    
+frame=  730 fps= 41 q=24.0 size=   15104KiB time=00:00:24.26 bitrate=5098.9kbits/s speed=1.37x elapsed=0:00:17.66    
+frame=  754 fps= 41 q=24.0 size=   15872KiB time=00:00:25.06 bitrate=5187.1kbits/s speed=1.38x elapsed=0:00:18.18    
+frame=  775 fps= 41 q=24.0 size=   16128KiB time=00:00:25.76 bitrate=5127.6kbits/s speed=1.38x elapsed=0:00:18.70    
+frame=  802 fps= 42 q=24.0 size=   16896KiB time=00:00:26.66 bitrate=5190.5kbits/s speed=1.39x elapsed=0:00:19.22    
+frame=  821 fps= 42 q=24.0 size=   17408KiB time=00:00:27.30 bitrate=5223.7kbits/s speed=1.38x elapsed=0:00:19.73    
+frame=  842 fps= 42 q=24.0 size=   17664KiB time=00:00:28.00 bitrate=5168.0kbits/s speed=1.38x elapsed=0:00:20.25    
+frame=  861 fps= 41 q=24.0 size=   18176KiB time=00:00:28.63 bitrate=5200.2kbits/s speed=1.38x elapsed=0:00:20.76    
+frame=  880 fps= 41 q=24.0 size=   18688KiB time=00:00:29.26 bitrate=5231.0kbits/s speed=1.38x elapsed=0:00:21.27    
+frame=  901 fps= 41 q=24.0 size=   18944KiB time=00:00:29.96 bitrate=5178.7kbits/s speed=1.38x elapsed=0:00:21.79    
+frame=  929 fps= 42 q=24.0 size=   19456KiB time=00:00:30.90 bitrate=5158.1kbits/s speed=1.39x elapsed=0:00:22.30    
+frame=  949 fps= 42 q=24.0 size=   19712KiB time=00:00:31.56 bitrate=5115.6kbits/s speed=1.38x elapsed=0:00:22.82    
+frame=  978 fps= 42 q=24.0 size=   20480KiB time=00:00:32.53 bitrate=5156.9kbits/s speed=1.39x elapsed=0:00:23.33    
+frame= 1007 fps= 42 q=24.0 size=   20992KiB time=00:00:33.50 bitrate=5133.3kbits/s speed= 1.4x elapsed=0:00:23.85    
+frame= 1038 fps= 43 q=24.0 size=   21504KiB time=00:00:34.53 bitrate=5101.2kbits/s speed=1.42x elapsed=0:00:24.36    
+frame= 1065 fps= 43 q=24.0 size=   22272KiB time=00:00:35.43 bitrate=5149.2kbits/s speed=1.42x elapsed=0:00:24.87    
+frame= 1095 fps= 43 q=24.0 size=   22784KiB time=00:00:36.43 bitrate=5123.0kbits/s speed=1.43x elapsed=0:00:25.40    
+[out#0/mp4 @ 000001ce5298e800] video:23441KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.061078%
+frame= 1140 fps= 44 q=-1.0 Lsize=   23455KiB time=00:00:37.93 bitrate=5065.4kbits/s speed=1.47x elapsed=0:00:25.81    
+[libx264 @ 000001ce50cbeb00] frame I:7     Avg QP:14.50  size:182422
+[libx264 @ 000001ce50cbeb00] frame P:334   Avg QP:17.76  size: 48390
+[libx264 @ 000001ce50cbeb00] frame B:799   Avg QP:21.46  size:  8215
+[libx264 @ 000001ce50cbeb00] consecutive B-frames:  1.1% 13.7%  7.6% 77.5%
+[libx264 @ 000001ce50cbeb00] mb I  I16..4:  6.0% 78.5% 15.5%
+[libx264 @ 000001ce50cbeb00] mb P  I16..4:  1.7%  7.8%  0.7%  P16..4: 43.1% 21.7%  8.0%  0.0%  0.0%    skip:17.0%
+[libx264 @ 000001ce50cbeb00] mb B  I16..4:  0.2%  0.5%  0.0%  B16..8: 31.8%  2.9%  0.4%  direct: 1.8%  skip:62.5%  L0:47.8% L1:44.5% BI: 7.7%
+[libx264 @ 000001ce50cbeb00] 8x8 transform intra:75.9% inter:77.5%
+[libx264 @ 000001ce50cbeb00] coded y,uvDC,uvAC intra: 66.7% 79.6% 36.3% inter: 13.8% 18.8% 0.4%
+[libx264 @ 000001ce50cbeb00] i16 v,h,dc,p: 17% 24%  7% 52%
+[libx264 @ 000001ce50cbeb00] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 23% 14%  4%  7%  7%  9%  6%  7%
+[libx264 @ 000001ce50cbeb00] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 25% 13%  4%  9%  7%  8%  4%  3%
+[libx264 @ 000001ce50cbeb00] i8c dc,h,v,p: 43% 26% 21% 11%
+[libx264 @ 000001ce50cbeb00] Weighted P-Frames: Y:1.5% UV:0.3%
+[libx264 @ 000001ce50cbeb00] ref P L0: 62.8% 16.1% 16.6%  4.4%  0.1%
+[libx264 @ 000001ce50cbeb00] ref B L0: 90.7%  8.0%  1.3%
+[libx264 @ 000001ce50cbeb00] ref B L1: 98.0%  2.0%
+[libx264 @ 000001ce50cbeb00] kb/s:5053.23
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\syowa\anokoro\shorts-02\generation\video_noaudio.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 5056 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 5053 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.102 libx264
+[aist#1:0/pcm_s16le @ 0000015bdf272e00] Guessed Channel Layout: stereo
+Input #1, wav, from 'E:\syowa\anokoro\shorts-02\generation\audio_bed.wav':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Duration: 00:00:38.02, bitrate: 1536 kb/s
+  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to 'E:\syowa\anokoro\shorts-02\蝠・ｺ苓｡励∈雋ｷ縺・黄縺ｫ陦後￥蜊亥ｾ契螳梧・迚・v2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, q=2-31, 5053 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.102 libx264
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
+    Metadata:
+      encoder         : Lavc62.28.102 aac
+frame=  121 fps=0.0 q=-1.0 size=    2560KiB time=00:00:03.96 bitrate=5287.0kbits/s speed=7.58x elapsed=0:00:00.52    
+frame=  176 fps=170 q=-1.0 size=    3840KiB time=00:00:05.80 bitrate=5423.7kbits/s speed=5.59x elapsed=0:00:01.03    
+frame=  740 fps=478 q=-1.0 size=   16128KiB time=00:00:24.72 bitrate=5343.5kbits/s speed=  16x elapsed=0:00:01.54    
+frame=  925 fps=449 q=-1.0 size=   20224KiB time=00:00:30.84 bitrate=5370.7kbits/s speed=  15x elapsed=0:00:02.06    
+[mp4 @ 0000015bdf648740] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000015bdd023a00] video:23441KiB audio:892KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.172864%
+frame= 1140 fps=459 q=-1.0 Lsize=   24375KiB time=00:00:37.93 bitrate=5264.0kbits/s speed=15.3x elapsed=0:00:02.48    
+[aac @ 0000015bdd0d8300] Qavg: 555.215
+DONE E:\syowa\anokoro\shorts-02\商店街へ買い物に行く午後_完成版_v2.mp4
+2026-12-03T11:36:23.6277054+09:00 {
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "30/1"
+        },
+        {
+            "codec_name": "aac",
+            "r_frame_rate": "0/0"
+        }
+    ],
+    "format": {
+        "duration": "38.000000",
+        "size": "24960346"
+    }
+}
+
+2026-12-03T11:36:23.6389428+09:00 ALL DONE V2

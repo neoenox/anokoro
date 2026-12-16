@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit room with a wooden desk and chair. A child with short dark hair, wearing a light blue denim dress and white socks, sits at the desk reading an open book. The desk holds another open book, a pencil, and a cup with colored pencils. A bookshelf with books and a window with sheer curtains are visible. A bed with a plaid blanket is partially seen in the foreground.\n\n3) No clearly modern objects are visible.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 130,
+  "seconds": 13.35899999999674
+ }
+]

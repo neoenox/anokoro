@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a hand holding a white, rectangular device with an antenna, likely a walkie-talkie, over a wooden table. On the table lies an open notebook. The background features a traditional-style wooden door or paneling. The person’s sleeve is visible, suggesting a light-colored shirt. No bags or shops are visible.\n\n3) The device is a modern walkie-talkie, but no smartphones, tablets, digital signage, or touchscreens are visible.\n\n4) No physical damage or distortion is visible on the device or surrounding objects.",
+  "tokens": 136,
+  "seconds": 10.969000000040978
+ }
+]

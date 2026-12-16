@@ -1,0 +1,93 @@
+{
+ "1": {
+  "id": "j8b1a976ce90f",
+  "status": "waiting",
+  "ahead": null
+ },
+ "2": {
+  "id": "j1b99f847856d",
+  "status": "waiting",
+  "ahead": 1
+ },
+ "3": {
+  "id": "j0f58fde08b6b",
+  "status": "waiting",
+  "ahead": 2
+ },
+ "4": {
+  "id": "ja085a8f8f8ec",
+  "status": "waiting",
+  "ahead": 3
+ },
+ "5": {
+  "id": "j7809e2040fe8",
+  "status": "waiting",
+  "ahead": 4
+ },
+ "6": {
+  "id": "j8a23e6e46f96",
+  "status": "waiting",
+  "ahead": 5
+ },
+ "7": {
+  "id": "jb1b73efd4969",
+  "status": "waiting",
+  "ahead": 6
+ },
+ "8": {
+  "id": "j1a1764d9f339",
+  "status": "waiting",
+  "ahead": 7
+ },
+ "regen": {
+  "2": {
+   "id": "j6d49bf9e920c",
+   "status": "waiting",
+   "ahead": 5
+  },
+  "6": {
+   "id": "j1bb0db87176b",
+   "status": "waiting",
+   "ahead": 6
+  },
+  "7": {
+   "id": "j4e1058e59094",
+   "status": "waiting",
+   "ahead": 7
+  }
+ },
+ "regen_s2": {
+  "3": {
+   "id": "j9a5a70d1dd28",
+   "status": "waiting",
+   "ahead": null
+  },
+  "4": {
+   "id": "j593d8b238140",
+   "status": "waiting",
+   "ahead": 1
+  },
+  "6": {
+   "id": "jd4838d39b078",
+   "status": "waiting",
+   "ahead": 2
+  },
+  "7": {
+   "id": "j85b59b9f5350",
+   "status": "waiting",
+   "ahead": 3
+  },
+  "8": {
+   "id": "j83848e319feb",
+   "status": "waiting",
+   "ahead": 4
+  }
+ },
+ "regen_s3": {
+  "5": {
+   "id": "j640aa6bb94e0",
+   "status": "waiting",
+   "ahead": 1
+  }
+ }
+}

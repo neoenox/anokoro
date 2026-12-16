@@ -1,0 +1,71 @@
+{
+  "project": "あのころ。 Shorts第1作「あの団地の、夏の日曜日」",
+  "source": "E:/syowa/anokoro/shorts-01/制作指示書.md 第5章 H3プロンプト",
+  "note": "H3で1カットずつ生成する。音声は生成後に破棄し、BGMのみ別途合成する。",
+  "cuts": [
+    {
+      "id": 1,
+      "year": "1985",
+      "slug": "window",
+      "title": "窓辺・手で窓を開ける",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1985. LOCATION: The living room of a fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, camera positioned at the living room entrance facing the window and the central courtyard, with the balcony, the neighboring building and the laundry line visible in the same fixed framing across all eras. SEASON AND TIME: Summer, clear early Sunday morning, around 7 a.m., soft sunlight through the window. SUBJECT: A Japanese woman in her thirties in a simple 1980s short-sleeved cotton blouse and loose slacks, standing beside the window, her hand on the aluminum sliding window frame. ACTION: She slides the window open with one hand. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 1980s aluminum window frames, simple cotton clothing, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 2,
+      "year": "1985",
+      "slug": "barley_tea",
+      "title": "座卓・麦茶を一口",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1985. LOCATION: The living room of a fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, camera positioned at the living room entrance facing the window and the central courtyard, with the balcony, the neighboring building and the laundry line visible in the same fixed framing across all eras. SEASON AND TIME: Summer, clear Sunday morning, around 9 a.m., gentle daylight from the window. SUBJECT: A low wooden family table with a plastic fruit bowl, a folded newspaper and a glass of barley tea on a coaster, with the window and courtyard beyond. ACTION: A hand reaches in and lifts the glass of barley tea from the table. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 1980s wooden table, plastic bowl, paper newspaper, simple glass, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 3,
+      "year": "1985",
+      "slug": "ice",
+      "title": "台所・氷をグラスに",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1985. LOCATION: The kitchen of the same fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, a separate angle facing the old sink and refrigerator area of the same 1985 home. SEASON AND TIME: Summer, clear Sunday morning, around 9 a.m., soft daylight from the kitchen window. SUBJECT: A Japanese woman in her thirties in a simple 1980s short-sleeved cotton blouse and loose slacks, standing at the kitchen sink with a metal ice tray and a clear glass. ACTION: She drops a single ice cube from the tray into the glass. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 1980s metal ice tray, old-fashioned refrigerator, plain glass, simple cotton clothing, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 4,
+      "year": "1995",
+      "slug": "remote",
+      "title": "居間・リモコンを取る",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1995. LOCATION: The living room of a fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, camera positioned at the living room entrance facing the window and the central courtyard, with the balcony, the neighboring building and the laundry line visible in the same fixed framing across all eras. SEASON AND TIME: Summer, clear Sunday morning, around 10 a.m., bright daylight from the window. SUBJECT: A compact 1990s CRT television with a rabbit-ear antenna on a low wooden stand, a remote control resting on the table, with the same window and courtyard beyond. ACTION: A hand reaches in and picks up the remote control from the table. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 1990s CRT television, rabbit-ear antenna, bulky plastic remote control, no flat-screen TV, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 5,
+      "year": "1995",
+      "slug": "fridge",
+      "title": "台所・冷蔵庫を開ける",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1995. LOCATION: The kitchen of the same fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, a separate angle facing the same kitchen refrigerator and sink area of the same 1995 home. SEASON AND TIME: Summer, clear Sunday morning, around 10 a.m., soft daylight from the kitchen window. SUBJECT: A Japanese woman in her forties in a simple 1990s short-sleeved blouse and comfortable slacks, standing in front of a 1990s white refrigerator with a magnetic note pad. ACTION: She opens the refrigerator door with one hand. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 1990s white refrigerator, simple 1990s clothing, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 6,
+      "year": "2005",
+      "slug": "lcd_tv",
+      "title": "居間・液晶テレビの前",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 2005. LOCATION: The living room of a fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, camera positioned at the living room entrance facing the window and the central courtyard, with the balcony, the neighboring building and the laundry line visible in the same fixed framing across all eras. SEASON AND TIME: Summer, clear Sunday afternoon, around 3 p.m., warm daylight from the window. SUBJECT: A Japanese man in his thirties in a simple 2000s polo shirt and casual trousers, sitting on the floor before a slim early flat-screen LCD television on a low stand, with the same window and courtyard beyond. ACTION: He sits quietly watching the LCD television. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: Early 2000s flat-screen LCD television, 2000s casual clothing, no CRT television, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 7,
+      "year": "2005",
+      "slug": "laundry",
+      "title": "ベランダ・洗濯物を干す",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 2005. LOCATION: The balcony of the same fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, a separate angle facing the balcony laundry line with the neighboring building and the central courtyard visible beyond. SEASON AND TIME: Summer, clear Sunday afternoon, around 4 p.m., warm afternoon sunlight. SUBJECT: A Japanese woman in her thirties in a simple 2000s short-sleeved shirt and casual capri pants, holding folded towels and a wooden laundry clip, with the same balcony and neighboring building. ACTION: She hangs a towel on the balcony laundry line with a wooden clip. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: 2000s casual clothing, wooden laundry clips, old apartment balcony and laundry line, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    },
+    {
+      "id": 8,
+      "year": "2005",
+      "slug": "sunset",
+      "title": "窓辺・夕焼けの余韻",
+      "camera": "Static",
+      "prompt": "Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 2005. LOCATION: The living room of a fictional apartment in Midorigaoka Housing Estate, a five-story 1972-built concrete danchi with 2DK layout, camera positioned at the living room entrance facing the window and the central courtyard, with the balcony, the neighboring building and the laundry line visible in the same fixed framing across all eras. SEASON AND TIME: Summer, clear Sunday evening, around 6:30 p.m., warm orange sunset light through the window. SUBJECT: The quiet living room with the low wooden table, a folded newspaper, a glass on a coaster and the same window and courtyard beyond, with no one in the frame. ACTION: Sunset light slowly fades across the empty living room floor. CAMERA: Static. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: Simple household objects appropriate to a 2005 Japanese danchi living room, no modern smartphones, no modern vehicles, no modern signage, no objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words."
+    }
+  ]
+}

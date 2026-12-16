@@ -1,0 +1,537 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 968 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 831 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001efd4f372c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001efd4f372c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001efd4f372c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/mp4 @ 000001efd2e72cc0] video:763KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.198342%
+frame=   60 fps=0.0 q=-1.0 Lsize=     764KiB time=00:00:01.93 bitrate=3238.0kbits/s speed=4.13x elapsed=0:00:00.46    
+[libx264 @ 000001efd4f372c0] frame I:1     Avg QP: 9.90  size:149196
+[libx264 @ 000001efd4f372c0] frame P:20    Avg QP:12.56  size: 30333
+[libx264 @ 000001efd4f372c0] frame B:39    Avg QP:14.60  size:   627
+[libx264 @ 000001efd4f372c0] consecutive B-frames: 10.0%  6.7% 10.0% 73.3%
+[libx264 @ 000001efd4f372c0] mb I  I16..4: 33.0% 57.4%  9.7%
+[libx264 @ 000001efd4f372c0] mb P  I16..4:  0.2%  0.3%  0.0%  P16..4: 15.8%  7.4%  5.9%  0.0%  0.0%    skip:70.4%
+[libx264 @ 000001efd4f372c0] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8:  5.9%  0.1%  0.0%  direct: 0.1%  skip:93.9%  L0:51.5% L1:46.0% BI: 2.5%
+[libx264 @ 000001efd4f372c0] 8x8 transform intra:56.9% inter:61.3%
+[libx264 @ 000001efd4f372c0] coded y,uvDC,uvAC intra: 36.1% 35.1% 27.8% inter: 5.9% 4.3% 0.3%
+[libx264 @ 000001efd4f372c0] i16 v,h,dc,p: 84% 13%  3%  0%
+[libx264 @ 000001efd4f372c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 36% 15%  2%  4%  3%  5%  3%  6%
+[libx264 @ 000001efd4f372c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 35%  7%  5%  9%  6%  9%  6%  9%
+[libx264 @ 000001efd4f372c0] i8c dc,h,v,p: 70% 20%  6%  4%
+[libx264 @ 000001efd4f372c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001efd4f372c0] ref P L0: 76.4% 15.2%  5.8%  2.6%
+[libx264 @ 000001efd4f372c0] ref B L0: 88.8% 10.1%  1.2%
+[libx264 @ 000001efd4f372c0] ref B L1: 97.9%  2.1%
+[libx264 @ 000001efd4f372c0] kb/s:3121.20
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut2_r3.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1347 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1212 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000028fa0f9d780] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000028fa0f9d780] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000028fa0f9d780] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   21 fps=0.0 q=24.0 size=     512KiB time=00:00:00.63 bitrate=6623.2kbits/s speed= 1.2x elapsed=0:00:00.52    frame=   78 fps= 75 q=24.0 size=    1792KiB time=00:00:02.53 bitrate=5794.9kbits/s speed=2.43x elapsed=0:00:01.04    frame=  140 fps= 90 q=-1.0 size=    3072KiB time=00:00:04.60 bitrate=5470.9kbits/s speed=2.95x elapsed=0:00:01.56    [out#0/mp4 @ 0000028fa0f3f080] video:3192KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.081903%
+frame=  150 fps= 94 q=-1.0 Lsize=    3195KiB time=00:00:04.93 bitrate=5304.6kbits/s speed=3.08x elapsed=0:00:01.60    
+[libx264 @ 0000028fa0f9d780] frame I:1     Avg QP:16.29  size:222177
+[libx264 @ 0000028fa0f9d780] frame P:45    Avg QP:16.87  size: 54049
+[libx264 @ 0000028fa0f9d780] frame B:104   Avg QP:21.44  size:  5898
+[libx264 @ 0000028fa0f9d780] consecutive B-frames:  4.0%  9.3%  4.0% 82.7%
+[libx264 @ 0000028fa0f9d780] mb I  I16..4:  5.8% 78.5% 15.6%
+[libx264 @ 0000028fa0f9d780] mb P  I16..4:  0.6%  5.2%  0.7%  P16..4: 30.0% 17.6% 10.2%  0.0%  0.0%    skip:35.8%
+[libx264 @ 0000028fa0f9d780] mb B  I16..4:  0.1%  0.4%  0.0%  B16..8: 20.5%  1.8%  0.4%  direct: 1.4%  skip:75.5%  L0:46.8% L1:45.9% BI: 7.3%
+[libx264 @ 0000028fa0f9d780] 8x8 transform intra:79.2% inter:64.5%
+[libx264 @ 0000028fa0f9d780] coded y,uvDC,uvAC intra: 76.3% 79.9% 51.9% inter: 11.9% 11.2% 0.9%
+[libx264 @ 0000028fa0f9d780] i16 v,h,dc,p: 36% 41%  9% 14%
+[libx264 @ 0000028fa0f9d780] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 22% 13%  3%  5%  7%  5%  7%  7%
+[libx264 @ 0000028fa0f9d780] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 32% 25% 11%  3%  6%  7%  6%  5%  5%
+[libx264 @ 0000028fa0f9d780] i8c dc,h,v,p: 31% 33% 27%  9%
+[libx264 @ 0000028fa0f9d780] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000028fa0f9d780] ref P L0: 68.2% 16.8% 11.4%  3.6%
+[libx264 @ 0000028fa0f9d780] ref B L0: 91.4%  7.4%  1.2%
+[libx264 @ 0000028fa0f9d780] ref B L1: 97.4%  2.6%
+[libx264 @ 0000028fa0f9d780] kb/s:5228.51
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut3_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 2393 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 2259 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 0000021b6d8ce1c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0000021b6d8ce1c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0000021b6d8ce1c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut3.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    9 fps=0.0 q=24.0 size=     256KiB time=00:00:00.23 bitrate=8989.5kbits/s speed=0.449x elapsed=0:00:00.51    frame=   44 fps= 43 q=24.0 size=    1536KiB time=00:00:01.40 bitrate=8988.1kbits/s speed=1.35x elapsed=0:00:01.03    frame=   82 fps= 53 q=24.0 size=    3072KiB time=00:00:02.66 bitrate=9437.3kbits/s speed=1.72x elapsed=0:00:01.54    frame=  126 fps= 61 q=24.0 size=    4864KiB time=00:00:04.13 bitrate=9640.2kbits/s speed=   2x elapsed=0:00:02.06    [out#0/mp4 @ 0000021b6d881540] video:5881KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.045381%
+frame=  150 fps= 65 q=-1.0 Lsize=    5884KiB time=00:00:04.93 bitrate=9770.4kbits/s speed=2.13x elapsed=0:00:02.31    
+[libx264 @ 0000021b6d8ce1c0] frame I:1     Avg QP:18.52  size:189822
+[libx264 @ 0000021b6d8ce1c0] frame P:40    Avg QP:18.99  size: 99243
+[libx264 @ 0000021b6d8ce1c0] frame B:109   Avg QP:23.23  size: 17084
+[libx264 @ 0000021b6d8ce1c0] consecutive B-frames:  0.7%  6.7%  2.0% 90.7%
+[libx264 @ 0000021b6d8ce1c0] mb I  I16..4:  2.8% 81.2% 15.9%
+[libx264 @ 0000021b6d8ce1c0] mb P  I16..4:  0.5%  5.8%  0.8%  P16..4: 40.7% 33.8% 13.8%  0.0%  0.0%    skip: 4.5%
+[libx264 @ 0000021b6d8ce1c0] mb B  I16..4:  0.0%  0.3%  0.0%  B16..8: 34.5%  7.3%  1.7%  direct: 3.7%  skip:52.4%  L0:45.5% L1:42.2% BI:12.3%
+[libx264 @ 0000021b6d8ce1c0] 8x8 transform intra:80.7% inter:70.7%
+[libx264 @ 0000021b6d8ce1c0] coded y,uvDC,uvAC intra: 83.0% 71.0% 38.9% inter: 26.0% 15.8% 0.4%
+[libx264 @ 0000021b6d8ce1c0] i16 v,h,dc,p: 32% 43%  9% 16%
+[libx264 @ 0000021b6d8ce1c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 36% 12%  3%  6%  6%  9%  5%  8%
+[libx264 @ 0000021b6d8ce1c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 33% 10%  4%  7%  7%  9%  5%  6%
+[libx264 @ 0000021b6d8ce1c0] i8c dc,h,v,p: 38% 38% 16%  7%
+[libx264 @ 0000021b6d8ce1c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0000021b6d8ce1c0] ref P L0: 54.8% 19.3% 20.7%  5.2%
+[libx264 @ 0000021b6d8ce1c0] ref B L0: 90.8%  7.2%  2.0%
+[libx264 @ 0000021b6d8ce1c0] ref B L1: 98.8%  1.2%
+[libx264 @ 0000021b6d8ce1c0] kb/s:9634.62
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut4_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1695 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1562 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 126 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001a1b404d100] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001a1b404d100] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001a1b404d100] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut4.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   21 fps=0.0 q=24.0 size=     512KiB time=00:00:00.63 bitrate=6623.2kbits/s speed=1.25x elapsed=0:00:00.50    frame=   70 fps= 69 q=24.0 size=    1792KiB time=00:00:02.26 bitrate=6476.7kbits/s speed=2.22x elapsed=0:00:01.02    frame=  131 fps= 85 q=24.0 size=    3584KiB time=00:00:04.30 bitrate=6828.0kbits/s speed= 2.8x elapsed=0:00:01.53    [out#0/mp4 @ 000001a1b4001880] video:4059KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.064023%
+frame=  150 fps= 92 q=-1.0 Lsize=    4061KiB time=00:00:04.93 bitrate=6744.3kbits/s speed=3.04x elapsed=0:00:01.62    
+[libx264 @ 000001a1b404d100] frame I:1     Avg QP:16.05  size:291909
+[libx264 @ 000001a1b404d100] frame P:54    Avg QP:17.06  size: 65934
+[libx264 @ 000001a1b404d100] frame B:95    Avg QP:20.76  size:  3193
+[libx264 @ 000001a1b404d100] consecutive B-frames: 10.0% 14.7%  6.0% 69.3%
+[libx264 @ 000001a1b404d100] mb I  I16..4:  5.7% 78.5% 15.8%
+[libx264 @ 000001a1b404d100] mb P  I16..4:  0.4%  2.5%  0.3%  P16..4: 30.7% 19.5% 13.1%  0.0%  0.0%    skip:33.4%
+[libx264 @ 000001a1b404d100] mb B  I16..4:  0.0%  0.1%  0.0%  B16..8: 16.4%  1.0%  0.2%  direct: 0.7%  skip:81.6%  L0:47.0% L1:47.7% BI: 5.3%
+[libx264 @ 000001a1b404d100] 8x8 transform intra:77.9% inter:63.6%
+[libx264 @ 000001a1b404d100] coded y,uvDC,uvAC intra: 72.4% 73.8% 55.2% inter: 15.1% 12.4% 0.9%
+[libx264 @ 000001a1b404d100] i16 v,h,dc,p: 33% 40% 17% 10%
+[libx264 @ 000001a1b404d100] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 14% 24% 19%  4%  9%  7% 10%  5%  9%
+[libx264 @ 000001a1b404d100] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 30%  9%  4% 10%  8% 11%  4%  7%
+[libx264 @ 000001a1b404d100] i8c dc,h,v,p: 38% 35% 15% 11%
+[libx264 @ 000001a1b404d100] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001a1b404d100] ref P L0: 72.4% 17.9%  7.2%  2.5%
+[libx264 @ 000001a1b404d100] ref B L0: 90.7%  8.1%  1.2%
+[libx264 @ 000001a1b404d100] ref B L1: 98.0%  2.0%
+[libx264 @ 000001a1b404d100] kb/s:6649.02
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut5_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 2726 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 2593 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001f09d68e500] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001f09d68e500] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001f09d68e500] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut5.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    5 fps=0.0 q=24.0 size=     256KiB time=00:00:00.10 bitrate=20975.4kbits/s speed=0.189x elapsed=0:00:00.52    frame=   40 fps= 38 q=24.0 size=    1792KiB time=00:00:01.26 bitrate=11589.8kbits/s speed=1.21x elapsed=0:00:01.04    frame=   83 fps= 53 q=24.0 size=    3840KiB time=00:00:02.70 bitrate=11651.0kbits/s speed=1.73x elapsed=0:00:01.55    frame=  120 fps= 58 q=24.0 size=    5376KiB time=00:00:03.93 bitrate=11196.8kbits/s speed= 1.9x elapsed=0:00:02.07    [out#0/mp4 @ 000001f09b6bf5c0] video:6630KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.039902%
+frame=  150 fps= 63 q=-1.0 Lsize=    6633KiB time=00:00:04.93 bitrate=11013.8kbits/s speed=2.07x elapsed=0:00:02.38    
+[libx264 @ 000001f09d68e500] frame I:1     Avg QP:19.31  size:218513
+[libx264 @ 000001f09d68e500] frame P:38    Avg QP:19.00  size:122053
+[libx264 @ 000001f09d68e500] frame B:111   Avg QP:23.20  size: 17405
+[libx264 @ 000001f09d68e500] consecutive B-frames:  0.7%  0.0%  6.0% 93.3%
+[libx264 @ 000001f09d68e500] mb I  I16..4:  2.2% 80.6% 17.2%
+[libx264 @ 000001f09d68e500] mb P  I16..4:  0.4%  6.9%  1.3%  P16..4: 38.7% 34.0% 14.9%  0.0%  0.0%    skip: 3.8%
+[libx264 @ 000001f09d68e500] mb B  I16..4:  0.0%  0.2%  0.0%  B16..8: 34.0%  6.3%  1.6%  direct: 4.0%  skip:53.8%  L0:44.2% L1:44.1% BI:11.7%
+[libx264 @ 000001f09d68e500] 8x8 transform intra:80.4% inter:73.0%
+[libx264 @ 000001f09d68e500] coded y,uvDC,uvAC intra: 87.9% 67.0% 31.7% inter: 26.0% 15.7% 0.7%
+[libx264 @ 000001f09d68e500] i16 v,h,dc,p: 26% 39% 12% 23%
+[libx264 @ 000001f09d68e500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 11% 31% 11%  5%  8%  5% 12%  6% 11%
+[libx264 @ 000001f09d68e500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 12% 31% 10%  5%  9%  6% 12%  5%  9%
+[libx264 @ 000001f09d68e500] i8c dc,h,v,p: 44% 36% 12%  7%
+[libx264 @ 000001f09d68e500] Weighted P-Frames: Y:2.6% UV:0.0%
+[libx264 @ 000001f09d68e500] ref P L0: 51.2% 17.5% 21.8%  9.4%
+[libx264 @ 000001f09d68e500] ref B L0: 93.0%  5.7%  1.3%
+[libx264 @ 000001f09d68e500] ref B L1: 98.4%  1.6%
+[libx264 @ 000001f09d68e500] kb/s:10861.53
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut6_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1093 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 958 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000002179d68d2c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002179d68d2c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000002179d68d2c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut6.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   28 fps=0.0 q=24.0 size=     512KiB time=00:00:00.86 bitrate=4840.0kbits/s speed=1.66x elapsed=0:00:00.52    frame=   88 fps= 85 q=24.0 size=    1536KiB time=00:00:02.86 bitrate=4389.5kbits/s speed=2.76x elapsed=0:00:01.03    [out#0/mp4 @ 000002179b5b4040] video:2646KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.096741%
+frame=  150 fps=106 q=-1.0 Lsize=    2648KiB time=00:00:04.93 bitrate=4397.7kbits/s speed=3.47x elapsed=0:00:01.42    
+[libx264 @ 000002179d68d2c0] frame I:1     Avg QP:14.85  size:216703
+[libx264 @ 000002179d68d2c0] frame P:56    Avg QP:16.03  size: 41432
+[libx264 @ 000002179d68d2c0] frame B:93    Avg QP:20.13  size:  1847
+[libx264 @ 000002179d68d2c0] consecutive B-frames:  9.3% 21.3%  8.0% 61.3%
+[libx264 @ 000002179d68d2c0] mb I  I16..4: 11.3% 71.2% 17.5%
+[libx264 @ 000002179d68d2c0] mb P  I16..4:  0.4%  1.9%  0.2%  P16..4: 27.6% 14.5%  9.5%  0.0%  0.0%    skip:45.9%
+[libx264 @ 000002179d68d2c0] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8: 17.4%  0.4%  0.1%  direct: 0.5%  skip:81.6%  L0:45.6% L1:51.9% BI: 2.5%
+[libx264 @ 000002179d68d2c0] 8x8 transform intra:74.8% inter:60.4%
+[libx264 @ 000002179d68d2c0] coded y,uvDC,uvAC intra: 52.6% 52.5% 42.9% inter: 10.1% 9.9% 0.8%
+[libx264 @ 000002179d68d2c0] i16 v,h,dc,p: 56% 34%  7%  4%
+[libx264 @ 000002179d68d2c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 23% 35%  2%  4%  4%  5%  3%  5%
+[libx264 @ 000002179d68d2c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 29% 12%  3%  8%  5%  7%  3%  4%
+[libx264 @ 000002179d68d2c0] i8c dc,h,v,p: 53% 27% 16%  5%
+[libx264 @ 000002179d68d2c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000002179d68d2c0] ref P L0: 71.6% 15.8%  9.6%  2.9%
+[libx264 @ 000002179d68d2c0] ref B L0: 88.6%  9.9%  1.5%
+[libx264 @ 000002179d68d2c0] ref B L1: 97.3%  2.7%
+[libx264 @ 000002179d68d2c0] kb/s:4333.79
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut7_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1165 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1031 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 000001816d2a5500] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000001816d2a5500] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000001816d2a5500] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut7.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=   28 fps=0.0 q=24.0 size=     512KiB time=00:00:00.86 bitrate=4840.0kbits/s speed=1.72x elapsed=0:00:00.50    frame=   87 fps= 85 q=24.0 size=    1536KiB time=00:00:02.83 bitrate=4441.2kbits/s speed=2.78x elapsed=0:00:01.01    [out#0/mp4 @ 000001816d240880] video:2766KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.093381%
+frame=  150 fps=104 q=-1.0 Lsize=    2769KiB time=00:00:04.93 bitrate=4597.5kbits/s speed=3.44x elapsed=0:00:01.43    
+[libx264 @ 000001816d2a5500] frame I:1     Avg QP:14.95  size:218021
+[libx264 @ 000001816d2a5500] frame P:51    Avg QP:15.74  size: 45908
+[libx264 @ 000001816d2a5500] frame B:98    Avg QP:19.41  size:  2780
+[libx264 @ 000001816d2a5500] consecutive B-frames:  7.3% 14.7%  6.0% 72.0%
+[libx264 @ 000001816d2a5500] mb I  I16..4:  8.1% 78.1% 13.8%
+[libx264 @ 000001816d2a5500] mb P  I16..4:  0.4%  3.5%  0.3%  P16..4: 28.8% 15.5%  9.2%  0.0%  0.0%    skip:42.3%
+[libx264 @ 000001816d2a5500] mb B  I16..4:  0.0%  0.1%  0.0%  B16..8: 17.8%  0.6%  0.1%  direct: 0.9%  skip:80.4%  L0:47.0% L1:48.9% BI: 4.1%
+[libx264 @ 000001816d2a5500] 8x8 transform intra:80.9% inter:62.9%
+[libx264 @ 000001816d2a5500] coded y,uvDC,uvAC intra: 59.9% 63.5% 46.2% inter: 10.3% 10.8% 1.0%
+[libx264 @ 000001816d2a5500] i16 v,h,dc,p: 54% 28%  6% 12%
+[libx264 @ 000001816d2a5500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 21% 29%  3%  4%  5%  6%  4%  7%
+[libx264 @ 000001816d2a5500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 24% 13%  4%  7%  6%  8%  5%  6%
+[libx264 @ 000001816d2a5500] i8c dc,h,v,p: 42% 31% 19%  8%
+[libx264 @ 000001816d2a5500] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 000001816d2a5500] ref P L0: 69.7% 16.7% 10.4%  3.2%
+[libx264 @ 000001816d2a5500] ref B L0: 90.0%  8.7%  1.3%
+[libx264 @ 000001816d2a5500] ref B L1: 97.2%  2.8%
+[libx264 @ 000001816d2a5500] kb/s:4530.89
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments/cut8_s2.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.102
+  Duration: 00:00:05.18, start: 0.000000, bitrate: 1471 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 544x960, 1337 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 127 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[libx264 @ 00000220ff7100c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 00000220ff7100c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 00000220ff7100c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/cut8.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    7 fps=0.0 q=24.0 size=     256KiB time=00:00:00.16 bitrate=12585.2kbits/s speed=0.32x elapsed=0:00:00.52    frame=   40 fps= 39 q=24.0 size=    1024KiB time=00:00:01.26 bitrate=6622.9kbits/s speed=1.22x elapsed=0:00:01.03    frame=   83 fps= 54 q=24.0 size=    2304KiB time=00:00:02.70 bitrate=6990.6kbits/s speed=1.74x elapsed=0:00:01.54    frame=  120 fps= 58 q=24.0 size=    3328KiB time=00:00:03.93 bitrate=6931.4kbits/s speed=1.91x elapsed=0:00:02.06    frame=  153 fps= 59 q=24.0 size=    4352KiB time=00:00:05.03 bitrate=7083.2kbits/s speed=1.95x elapsed=0:00:02.57    [out#0/mp4 @ 00000220fd7e1900] video:4529KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.064796%
+frame=  180 fps= 69 q=-1.0 Lsize=    4532KiB time=00:00:05.93 bitrate=6257.0kbits/s speed=2.27x elapsed=0:00:02.61    
+[libx264 @ 00000220ff7100c0] frame I:1     Avg QP:17.41  size:127697
+[libx264 @ 00000220ff7100c0] frame P:54    Avg QP:17.03  size: 59801
+[libx264 @ 00000220ff7100c0] frame B:125   Avg QP:19.30  size: 10240
+[libx264 @ 00000220ff7100c0] consecutive B-frames:  1.1% 13.3% 16.7% 68.9%
+[libx264 @ 00000220ff7100c0] mb I  I16..4: 17.5% 67.6% 14.9%
+[libx264 @ 00000220ff7100c0] mb P  I16..4:  4.0%  9.2%  1.4%  P16..4: 37.9% 20.1%  8.4%  0.0%  0.0%    skip:19.0%
+[libx264 @ 00000220ff7100c0] mb B  I16..4:  0.4%  0.2%  0.0%  B16..8: 31.2%  4.4%  0.6%  direct: 3.0%  skip:60.1%  L0:43.1% L1:46.1% BI:10.7%
+[libx264 @ 00000220ff7100c0] 8x8 transform intra:61.0% inter:76.9%
+[libx264 @ 00000220ff7100c0] coded y,uvDC,uvAC intra: 43.0% 62.6% 29.0% inter: 15.2% 16.7% 0.6%
+[libx264 @ 00000220ff7100c0] i16 v,h,dc,p: 16% 58%  9% 17%
+[libx264 @ 00000220ff7100c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 17% 32% 31%  3%  3%  3%  3%  3%  5%
+[libx264 @ 00000220ff7100c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 20% 40% 21%  3%  4%  3%  4%  2%  3%
+[libx264 @ 00000220ff7100c0] i8c dc,h,v,p: 51% 35% 10%  4%
+[libx264 @ 00000220ff7100c0] Weighted P-Frames: Y:9.3% UV:0.0%
+[libx264 @ 00000220ff7100c0] ref P L0: 58.1% 16.6% 17.9%  7.0%  0.4%
+[libx264 @ 00000220ff7100c0] ref B L0: 88.3%  9.4%  2.3%
+[libx264 @ 00000220ff7100c0] ref B L1: 97.1%  2.9%
+[libx264 @ 00000220ff7100c0] kb/s:6182.60
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000193335d3d00] Auto-inserting h264_mp4toannexb bitstream filter
+Input #0, concat, from 'E:/syowa/anokoro/shorts-04/generation/segments_v4/list.txt':
+  Duration: N/A, start: 0.000000, bitrate: 3123 kb/s
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 3123 kb/s, 30 fps, 30 tbr, 15360 tbn
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.100 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/base.mp4':
+  Metadata:
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, q=2-31, 3123 kb/s, 30 fps, 30 tbr, 15360 tbn
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.100 libx264
+Press [q] to stop, [?] for help
+[mov,mp4,m4a,3gp,3g2,mj2 @ 00000193335d95c0] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 2 times
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0000019335a73900] Auto-inserting h264_mp4toannexb bitstream filter
+    Last message repeated 3 times
+[out#0/mp4 @ 0000019333585200] video:30466KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.047069%
+frame= 1140 fps=0.0 q=-1.0 Lsize=   30480KiB time=00:00:37.93 bitrate=6582.4kbits/s speed= 266x elapsed=0:00:00.14    
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments_v4/base.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 6570 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 6567 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.100 libx264
+Input #1, png_pipe, from 'E:/syowa/anokoro/shorts-04/generation/overlays/opening.png':
+  Duration: N/A, bitrate: N/A
+  Stream #1:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 30 fps, 30 tbr, 30 tbn
+Input #2, png_pipe, from 'E:/syowa/anokoro/shorts-04/generation/overlays/era1985.png':
+  Duration: N/A, bitrate: N/A
+  Stream #2:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 30 fps, 30 tbr, 30 tbn
+Input #3, png_pipe, from 'E:/syowa/anokoro/shorts-04/generation/overlays/era1995.png':
+  Duration: N/A, bitrate: N/A
+  Stream #3:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 30 fps, 30 tbr, 30 tbn
+Input #4, png_pipe, from 'E:/syowa/anokoro/shorts-04/generation/overlays/era2005.png':
+  Duration: N/A, bitrate: N/A
+  Stream #4:0: Video: png, rgba(pc, gbr/unknown/unknown), 1080x1920, 30 fps, 30 tbr, 30 tbn
+Stream mapping:
+  Stream #0:0 (h264) -> overlay
+  Stream #1:0 (png) -> format:default
+  Stream #2:0 (png) -> format:default
+  Stream #3:0 (png) -> format:default
+  Stream #4:0 (png) -> format:default
+  null:default -> Stream #0:0 (libx264)
+Press [q] to stop, [?] for help
+[libx264 @ 000002ad4030fc80] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 000002ad4030fc80] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 000002ad4030fc80] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/generation/segments_v4/video_noaudio.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1080x1920, q=2-31, 30 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.51    frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.02    frame=   19 fps= 12 q=24.0 size=     256KiB time=00:00:00.56 bitrate=3701.5kbits/s speed=0.365x elapsed=0:00:01.55    frame=   48 fps= 23 q=24.0 size=     512KiB time=00:00:01.53 bitrate=2735.7kbits/s speed=0.737x elapsed=0:00:02.08    frame=   74 fps= 29 q=24.0 size=    1280KiB time=00:00:02.40 bitrate=4369.2kbits/s speed=0.926x elapsed=0:00:02.59    frame=   98 fps= 32 q=24.0 size=    1536KiB time=00:00:03.20 bitrate=3932.3kbits/s speed=1.03x elapsed=0:00:03.10    frame=  124 fps= 34 q=24.0 size=    2048KiB time=00:00:04.06 bitrate=4125.6kbits/s speed=1.12x elapsed=0:00:03.62    frame=  150 fps= 36 q=24.0 size=    2560KiB time=00:00:04.93 bitrate=4251.1kbits/s speed=1.19x elapsed=0:00:04.13    frame=  174 fps= 37 q=24.0 size=    3328KiB time=00:00:05.73 bitrate=4755.2kbits/s speed=1.23x elapsed=0:00:04.65    frame=  198 fps= 38 q=24.0 size=    3584KiB time=00:00:06.53 bitrate=4494.0kbits/s speed=1.26x elapsed=0:00:05.16    frame=  218 fps= 38 q=24.0 size=    4352KiB time=00:00:07.20 bitrate=4951.7kbits/s speed=1.27x elapsed=0:00:05.68    frame=  237 fps= 38 q=24.0 size=    4864KiB time=00:00:07.83 bitrate=5086.8kbits/s speed=1.26x elapsed=0:00:06.19    frame=  257 fps= 38 q=24.0 size=    5632KiB time=00:00:08.50 bitrate=5428.0kbits/s speed=1.27x elapsed=0:00:06.71    frame=  277 fps= 38 q=24.0 size=    6400KiB time=00:00:09.16 bitrate=5719.5kbits/s speed=1.27x elapsed=0:00:07.23    frame=  293 fps= 38 q=24.0 size=    7168KiB time=00:00:09.70 bitrate=6053.7kbits/s speed=1.25x elapsed=0:00:07.75    frame=  312 fps= 38 q=24.0 size=    7936KiB time=00:00:10.33 bitrate=6291.5kbits/s speed=1.25x elapsed=0:00:08.26    frame=  332 fps= 38 q=24.0 size=    8704KiB time=00:00:11.00 bitrate=6482.1kbits/s speed=1.25x elapsed=0:00:08.78    frame=  351 fps= 38 q=24.0 size=    9472KiB time=00:00:11.63 bitrate=6670.1kbits/s speed=1.25x elapsed=0:00:09.29    frame=  377 fps= 38 q=24.0 size=   10496KiB time=00:00:12.50 bitrate=6878.7kbits/s speed=1.27x elapsed=0:00:09.81    frame=  402 fps= 39 q=24.0 size=   11008KiB time=00:00:13.33 bitrate=6763.3kbits/s speed=1.29x elapsed=0:00:10.32    frame=  427 fps= 39 q=24.0 size=   11520KiB time=00:00:14.16 bitrate=6661.6kbits/s speed=1.31x elapsed=0:00:10.83    frame=  452 fps= 40 q=24.0 size=   12544KiB time=00:00:15.00 bitrate=6850.7kbits/s speed=1.32x elapsed=0:00:11.36    frame=  478 fps= 40 q=24.0 size=   13056KiB time=00:00:15.86 bitrate=6740.9kbits/s speed=1.34x elapsed=0:00:11.88    frame=  500 fps= 40 q=24.0 size=   13568KiB time=00:00:16.60 bitrate=6695.7kbits/s speed=1.34x elapsed=0:00:12.41    frame=  521 fps= 40 q=24.0 size=   14336KiB time=00:00:17.30 bitrate=6788.5kbits/s speed=1.34x elapsed=0:00:12.92    frame=  541 fps= 40 q=24.0 size=   15360KiB time=00:00:17.96 bitrate=7003.5kbits/s speed=1.34x elapsed=0:00:13.44    frame=  557 fps= 40 q=24.0 size=   15872KiB time=00:00:18.50 bitrate=7028.3kbits/s speed=1.33x elapsed=0:00:13.95    frame=  577 fps= 40 q=24.0 size=   16896KiB time=00:00:19.16 bitrate=7221.5kbits/s speed=1.32x elapsed=0:00:14.48    frame=  597 fps= 40 q=24.0 size=   17664KiB time=00:00:19.83 bitrate=7296.0kbits/s speed=1.32x elapsed=0:00:14.99    frame=  619 fps= 40 q=24.0 size=   18688KiB time=00:00:20.56 bitrate=7443.7kbits/s speed=1.33x elapsed=0:00:15.51    frame=  639 fps= 40 q=24.0 size=   19456KiB time=00:00:21.23 bitrate=7506.3kbits/s speed=1.32x elapsed=0:00:16.02    frame=  662 fps= 40 q=24.0 size=   20480KiB time=00:00:22.00 bitrate=7626.0kbits/s speed=1.33x elapsed=0:00:16.54    frame=  689 fps= 40 q=24.0 size=   20992KiB time=00:00:22.90 bitrate=7509.5kbits/s speed=1.34x elapsed=0:00:17.06    frame=  715 fps= 41 q=24.0 size=   21504KiB time=00:00:23.76 bitrate=7412.1kbits/s speed=1.35x elapsed=0:00:17.57    frame=  741 fps= 41 q=24.0 size=   21760KiB time=00:00:24.63 bitrate=7236.5kbits/s speed=1.36x elapsed=0:00:18.09    frame=  768 fps= 41 q=24.0 size=   22272KiB time=00:00:25.53 bitrate=7145.7kbits/s speed=1.37x elapsed=0:00:18.60    frame=  795 fps= 42 q=24.0 size=   22784KiB time=00:00:26.43 bitrate=7061.0kbits/s speed=1.38x elapsed=0:00:19.11    frame=  821 fps= 42 q=24.0 size=   23040KiB time=00:00:27.30 bitrate=6913.7kbits/s speed=1.39x elapsed=0:00:19.63    frame=  849 fps= 42 q=24.0 size=   23552KiB time=00:00:28.23 bitrate=6833.7kbits/s speed= 1.4x elapsed=0:00:20.16    frame=  875 fps= 42 q=24.0 size=   23808KiB time=00:00:29.10 bitrate=6702.3kbits/s speed=1.41x elapsed=0:00:20.67    frame=  901 fps= 42 q=24.0 size=   24320KiB time=00:00:29.96 bitrate=6648.4kbits/s speed=1.41x elapsed=0:00:21.20    frame=  925 fps= 43 q=24.0 size=   24832KiB time=00:00:30.76 bitrate=6611.8kbits/s speed=1.42x elapsed=0:00:21.72    frame=  948 fps= 43 q=24.0 size=   25344KiB time=00:00:31.53 bitrate=6584.1kbits/s speed=1.42x elapsed=0:00:22.23    frame=  969 fps= 43 q=24.0 size=   25600KiB time=00:00:32.23 bitrate=6506.2kbits/s speed=1.42x elapsed=0:00:22.75    frame=  989 fps= 42 q=24.0 size=   26368KiB time=00:00:32.90 bitrate=6565.6kbits/s speed=1.41x elapsed=0:00:23.28    frame= 1009 fps= 42 q=24.0 size=   26880KiB time=00:00:33.56 bitrate=6560.1kbits/s speed=1.41x elapsed=0:00:23.80    frame= 1030 fps= 42 q=24.0 size=   27392KiB time=00:00:34.26 bitrate=6548.5kbits/s speed=1.41x elapsed=0:00:24.33    frame= 1050 fps= 42 q=24.0 size=   27904KiB time=00:00:34.93 bitrate=6543.6kbits/s speed=1.41x elapsed=0:00:24.84    frame= 1072 fps= 42 q=24.0 size=   28672KiB time=00:00:35.66 bitrate=6585.5kbits/s speed=1.41x elapsed=0:00:25.36    frame= 1111 fps= 43 q=24.0 size=   29696KiB time=00:00:36.96 bitrate=6580.8kbits/s speed=1.43x elapsed=0:00:25.87    [out#0/mp4 @ 000002ad3e194f40] video:29947KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.047836%
+frame= 1140 fps= 44 q=-1.0 Lsize=   29961KiB time=00:00:37.93 bitrate=6470.3kbits/s speed=1.46x elapsed=0:00:26.00    
+[libx264 @ 000002ad4030fc80] frame I:8     Avg QP:13.31  size:232321
+[libx264 @ 000002ad4030fc80] frame P:387   Avg QP:16.98  size: 58413
+[libx264 @ 000002ad4030fc80] frame B:745   Avg QP:20.65  size:  8322
+[libx264 @ 000002ad4030fc80] consecutive B-frames:  5.6% 19.8%  5.8% 68.8%
+[libx264 @ 000002ad4030fc80] mb I  I16..4: 12.5% 70.1% 17.4%
+[libx264 @ 000002ad4030fc80] mb P  I16..4:  1.0%  4.5%  0.9%  P16..4: 30.5% 18.1% 10.0%  0.0%  0.0%    skip:34.9%
+[libx264 @ 000002ad4030fc80] mb B  I16..4:  0.1%  0.3%  0.0%  B16..8: 24.1%  3.2%  0.8%  direct: 1.8%  skip:69.6%  L0:46.3% L1:45.2% BI: 8.5%
+[libx264 @ 000002ad4030fc80] 8x8 transform intra:69.7% inter:67.8%
+[libx264 @ 000002ad4030fc80] coded y,uvDC,uvAC intra: 60.6% 65.4% 36.4% inter: 14.8% 13.3% 0.6%
+[libx264 @ 000002ad4030fc80] i16 v,h,dc,p: 33% 46% 10% 11%
+[libx264 @ 000002ad4030fc80] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18% 28% 24%  3%  5%  5%  7%  4%  7%
+[libx264 @ 000002ad4030fc80] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 30% 13%  4%  6%  6%  7%  4%  5%
+[libx264 @ 000002ad4030fc80] i8c dc,h,v,p: 46% 32% 16%  6%
+[libx264 @ 000002ad4030fc80] Weighted P-Frames: Y:1.6% UV:0.0%
+[libx264 @ 000002ad4030fc80] ref P L0: 65.5% 17.3% 12.3%  4.8%  0.1%
+[libx264 @ 000002ad4030fc80] ref B L0: 90.1%  8.1%  1.7%
+[libx264 @ 000002ad4030fc80] ref B L1: 98.4%  1.6%
+[libx264 @ 000002ad4030fc80] kb/s:6455.74
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/syowa/anokoro/shorts-04/generation/segments_v4/video_noaudio.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Duration: 00:00:38.00, start: 0.000000, bitrate: 6458 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, 6455 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.100 libx264
+[aist#1:0/pcm_s16le @ 0000021f2ca87540] Guessed Channel Layout: stereo
+Input #1, wav, from 'E:/syowa/anokoro/shorts-02/generation/audio_bgm_v7.wav':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Duration: 00:00:38.00, bitrate: 1536 kb/s
+  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s16, 1536 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to 'E:/syowa/anokoro/shorts-04/公園の午後_完成版_v4.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.12.100
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1080x1920, q=2-31, 6455 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.100 libx264
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
+    Metadata:
+      encoder         : Lavc62.28.100 aac
+[mp4 @ 0000021f2caf6c00] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0000021f2ca35780] video:29947KiB audio:898KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.136118%
+frame= 1140 fps=0.0 q=-1.0 Lsize=   30887KiB time=00:00:37.93 bitrate=6670.3kbits/s speed=  83x elapsed=0:00:00.45    
+[aac @ 0000021f2ca8b900] Qavg: 763.396
+Input Integrated:    -14.2 LUFS
+Input True Peak:      -1.5 dBTP
+DONE

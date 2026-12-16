@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese-style room with tatami mats, a low wooden table, a floor lamp, and a television set on a stand. There is no visible clothing, bag, or shops.\n\n3) The television set is a modern electronic device, but no smartphones, tablets, or other digital signage or touchscreen devices are visible.\n\n4) No objects appear physically broken or distorted.",
+  "tokens": 104,
+  "seconds": 8.0
+ }
+]

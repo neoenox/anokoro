@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the vending machine has visible Japanese text and logos, including “Coca-Cola” and “7UP” on the product labels. The machine also has a small red sticker with “Coca-Cola” and a price tag of “¥150” visible near the bottom.\n\n2) Scene: A school or office campus pathway lined with trees and parked bicycles. It’s late afternoon, with soft, warm sunlight casting long shadows. The person is a young student in a white short-sleeved shirt, navy pleated skirt, white socks with navy stripes, and white sneakers. They carry a gray backpack with blue straps.\n\n3) Yes — the vending machine is a modern, digital vending machine with a touchscreen interface and product display. The bicycles are modern, and the setting suggests a contemporary urban or suburban environment.\n\n4) No — all elements appear physically intact and correctly formed. The person’s hands, face, and the vending machine are clear and undistorted.",
+  "tokens": 200,
+  "seconds": 18.296999999991385
+ }
+]

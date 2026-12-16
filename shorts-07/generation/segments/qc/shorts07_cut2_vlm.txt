@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the red label on the game cartridge has Japanese characters (likely “スーパーファミコン” — Super Famicom, though partially obscured). The TV brand “SONY” is visible on its lower bezel. The top of the TV has a small, partially visible label with Japanese text.\n\n2) Scene: A young boy with short black hair, wearing a plain white t-shirt, is crouching on a tatami mat in a traditional Japanese room. He is inserting a game cartridge into a gray and black Super Famicom console. Behind him is a CRT television with a wooden frame, and a framed photo sits on a wooden side table. The room has warm, dim lighting.\n\n3) No clearly modern objects. The console and TV are retro (1990s-era). No smartphones, tablets, or digital signage.\n\n4) No physical damage or distortion visible. The CRT screen is dark, but the console and TV are intact.",
+  "tokens": 200,
+  "seconds": 13.077999999979511
+ }
+]

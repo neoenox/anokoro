@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a quiet urban street at dusk, with a sidewalk paved with textured tiles running alongside a plain, light-colored building wall. The street is lined with utility poles and overhead wires, and a single streetlight casts a warm glow. No people, clothing, bags, or shops are visible. There are no machines or shops discernible.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 129,
+  "seconds": 9.01500000001397
+ }
+]

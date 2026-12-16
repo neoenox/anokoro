@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a dimly lit room at dusk, likely a study or bedroom with a wooden desk and chair. The desk is cluttered with books, a lamp, and two cups. The floor is covered with tatami mats and a blue-and-white checkered rug. There are curtains on either side of a window showing a residential area outside. No clothing or bags are visible. No machines or shops are present.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreens are visible.\n\n4) Nothing is physically broken or distorted; the scene appears intact and orderly.",
+  "tokens": 147,
+  "seconds": 12.28100000001723
+ }
+]

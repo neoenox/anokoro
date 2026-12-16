@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit, modestly furnished room, likely a child’s study or bedroom. A young child with short black hair, wearing a light gray sleeveless dress, sits at a wooden desk. On the desk are an open textbook, a pencil case, and a stack of books. Behind the child, a small, old-fashioned CRT television with an antenna sits on a wooden stand. A standing fan with a blue and white design is positioned to the child’s right. The room has a window with beige curtains, and a bed is partially visible to the right.\n\n3) No clearly modern objects are visible. The television is an analog CRT model, and the fan is a vintage-style electric fan.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 182,
+  "seconds": 15.889999999955762
+ }
+]

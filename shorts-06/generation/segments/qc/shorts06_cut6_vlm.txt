@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a blue sign with white Japanese characters (南児少) is visible on the phone booth.\n\n2) A young person with short dark hair, wearing a white t-shirt, blue jeans, and white sneakers, stands on a tiled sidewalk beside a black public phone booth. The background shows a quiet street with traditional Japanese-style buildings, a streetlamp, and a parked white car. A yellow awning extends from a building to the right.\n\n3) Yes — the person is holding a smartphone. The phone booth is a modern public telephone, but it’s not touchscreen or digital signage.\n\n4) No — the scene is clear and undistorted. The phone booth, clothing, and surroundings are intact.",
+  "tokens": 147,
+  "seconds": 11.062000000034459
+ }
+]

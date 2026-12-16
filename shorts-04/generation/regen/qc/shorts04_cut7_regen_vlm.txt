@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground with a beige spiral slide, a green-roofed platform, and yellow railings. A child in a white t-shirt and blue pants stands at the top of the slide. In the background, there are residential houses with tiled roofs and greenery. There are no bags or machines or shops visible.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 126,
+  "seconds": 11.672000000020489
+ }
+]

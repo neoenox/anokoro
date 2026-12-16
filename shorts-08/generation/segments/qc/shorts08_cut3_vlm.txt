@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a dimly lit traditional Japanese room with tatami mats. A wooden piggy bank sits on a dark wooden table. A person in a light-colored, possibly white, traditional garment (like a yukata or kimono) is seated on a cushion on the floor, facing the table. In the background, there’s a window with patterned glass and sheer curtains. On the table, there’s a small woven basket with incense sticks and a small container.\n\n3) No clearly modern objects are visible.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 141,
+  "seconds": 10.375
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the word \"Shortss\" is overlaid in large white letters in the center. Japanese characters are visible on shelves and signage inside the store, but not legible.\n\n2) The scene is the entrance to a brightly lit convenience store with red and white interior walls and fluorescent lighting. Shelves are stocked with packaged snacks and instant noodles. A small, old-style CRT monitor sits atop a display cart. No people, clothing, or bags are visible.\n\n3) No clearly modern objects like smartphones, tablets, or digital signage are visible. The CRT monitor is an older technology.\n\n4) No physical damage or distortion is visible. The image is clear and stable.",
+  "tokens": 138,
+  "seconds": 10.40700000000652
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — “Lenovo” is visible on the monitor’s bezel.\n\n2) A boy with short dark hair, wearing a white t-shirt and blue denim shorts, sits at a wooden desk. On the desk: a black CRT monitor (Lenovo brand), a black flip phone (with a colorful screen image), an open notebook, a black printer, a keyboard, and a pencil holder with colored pencils. To the left, a bookshelf holds stacked books.\n\n3) The monitor is a CRT (cathode-ray tube) model, typical of the early 2000s. The phone is a flip phone, also from the early 2000s. The printer is a black, older model. No modern devices like smartphones, tablets, or laptops are visible.\n\n4) No physical distortions or anomalies — all objects are properly positioned and intact. The boy’s limbs are normal, and no objects appear to pass through or merge with the body.",
+  "tokens": 201,
+  "seconds": 14.75
+ }
+]

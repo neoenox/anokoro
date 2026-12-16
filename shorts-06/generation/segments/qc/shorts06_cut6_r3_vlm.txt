@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a hand holding a silver flip phone against a textured, light-colored wall. The hand is bare, with no clothing or bag visible. There are no machines or shops in the frame.\n\n3) No clearly modern objects are visible. The phone is an older model, not a smartphone or tablet.\n\n4) The phone appears intact with no visible physical damage or distortion.",
+  "tokens": 102,
+  "seconds": 8.23399999999674
+ }
+]

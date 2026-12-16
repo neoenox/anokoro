@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground with a beige spiral slide, yellow railings, and a small tower structure. A child with dark hair, wearing a white shirt, is sitting at the top of the slide. The ground is paved with some grassy areas. In the background, there are residential houses with tiled roofs and trees. No bags or machines/shops are visible.\n\n3) No clearly modern objects such as smartphones, tablets, cars, or digital signage are visible.\n\n4) No physical damage or distortion is visible in the structure or the child.",
+  "tokens": 136,
+  "seconds": 11.312999999994645
+ }
+]

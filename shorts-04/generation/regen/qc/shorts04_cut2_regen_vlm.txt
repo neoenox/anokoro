@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is an outdoor playground with a rusted metal bar structure. A young girl in a white short-sleeved shirt, blue pleated skirt, white socks, and white shoes stands under the bar, holding it with both hands. She wears a straw hat. Behind her is a green fence, a bench, a tree, and a residential house. No bag is visible.\n\n3) No clearly modern objects are visible.\n\n4) The metal bar structure shows signs of rust and wear, but nothing is clearly broken or distorted.",
+  "tokens": 133,
+  "seconds": 10.35899999999674
+ }
+]

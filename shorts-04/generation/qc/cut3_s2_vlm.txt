@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) The child’s body is physically plausible: arms, legs, and hands are connected correctly to the body, with natural posture and proportions.\n\n2) The child does not pass through or intersect with the equipment; there is no body clipping or impossible overlap.\n\n3) There are no extra limbs, fused fingers, distorted face, or melted textures. The child’s features and limbs appear normal and realistic.\n\n4) There is no readable text, logos, or clearly modern objects visible in the frame.",
+  "tokens": 101,
+  "seconds": 14.85899999999674
+ }
+]

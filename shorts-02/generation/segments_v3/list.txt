@@ -1,0 +1,8 @@
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut1.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut2.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut3.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut4.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut5.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut6.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut7.mp4'
+file 'E:/syowa/anokoro/shorts-02/generation/segments_v3/cut8.mp4'

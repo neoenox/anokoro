@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese room with tatami mats. A child with short black hair, wearing a light gray short-sleeved shirt and khaki shorts, sits cross-legged on a blue and white patterned cushion. The child is facing a wooden coffee table with a black video game console on it. Behind the child is a dark wooden bookshelf with books and framed photos, and a vintage CRT television on a wooden stand with a small antenna on top. The room has wooden walls, a floral curtain, and framed artwork on the wall.\n\n3) No clearly modern objects are visible. The television and video game console are vintage or retro-style.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 170,
+  "seconds": 12.547000000020489
+ }
+]

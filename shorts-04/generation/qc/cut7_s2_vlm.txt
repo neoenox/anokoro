@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes, the child’s arms, legs, and hands are anatomically connected and proportionally correct.  \n2) No, the child does not intersect or pass through the equipment; they stand beside it with normal spatial separation.  \n3) No, there are no extra limbs, fused fingers, distorted face, or melted textures.  \n4) No readable text, logos, or clearly modern objects are visible.",
+  "tokens": 85,
+  "seconds": 6.592999999993481
+ }
+]

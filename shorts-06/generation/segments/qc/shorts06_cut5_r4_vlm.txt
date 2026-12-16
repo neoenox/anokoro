@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes, the letters \"PHS\" are visible on the device.\n\n2) A hand is holding a grey rectangular device with an antenna. The background is a plain, light-colored wall. No clothing, bags, or shops are visible.\n\n3) No clearly modern objects are visible. The device appears to be an older mobile phone or communication device.\n\n4) The device appears intact, with no visible physical damage or distortion.",
+  "tokens": 88,
+  "seconds": 8.702999999979511
+ }
+]

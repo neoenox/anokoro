@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is an outdoor playground with a child hanging from a metal bar. The child wears a white short-sleeved shirt, a blue skirt, white socks, white shoes, and a light-colored hat. In the background, there is a wooden bench, green fencing, and traditional Japanese-style houses with tiled roofs. No bags or machines/shops are visible.\n\n3) No clearly modern objects such as smartphones, tablets, cars, digital signage, or touchscreens are visible.\n\n4) The metal bar and its supports show some rust and wear, indicating age or exposure to weather. The child’s shoes and socks are clean, and the scene appears otherwise intact.",
+  "tokens": 159,
+  "seconds": 11.90700000000652
+ }
+]

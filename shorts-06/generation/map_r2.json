@@ -1,0 +1,32 @@
+{
+  "1": {
+    "id": "j673fdff2b1e6",
+    "label": "short6_cut1_r2",
+    "seed": 2026120801
+  },
+  "2": {
+    "id": "j30c0dc079cbb",
+    "label": "short6_cut2_r2",
+    "seed": 2026120802
+  },
+  "4": {
+    "id": "j51f017553160",
+    "label": "short6_cut4_r2",
+    "seed": 2026120804
+  },
+  "5": {
+    "id": "j5c14bd72f885",
+    "label": "short6_cut5_r2",
+    "seed": 2026120805
+  },
+  "6": {
+    "id": "j7b91fd99c5d6",
+    "label": "short6_cut6_r2",
+    "seed": 2026120806
+  },
+  "8": {
+    "id": "ja323c3767bcd",
+    "label": "short6_cut8_r2",
+    "seed": 2026120808
+  }
+}

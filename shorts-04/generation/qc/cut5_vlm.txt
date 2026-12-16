@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground at sunset, with two children on a seesaw. They are both wearing white t-shirts and blue shorts, with white socks and sneakers. Behind them are residential houses, a fence, and trees. A wooden sandbox is in the foreground. No bags or shops are visible.\n\n3) No clearly modern objects like smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 119,
+  "seconds": 10.328999999997905
+ }
+]

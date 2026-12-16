@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young boy in a white t-shirt and denim shorts sitting at a wooden desk. On the desk is an older-style beige CRT monitor with a bulky, beige keyboard and a matching mouse. To the left of the monitor is a small, older model television or microwave oven. Behind the desk is a window with sheer curtains, and a bookshelf with books and a black electronic device (possibly a stereo or VCR) is visible.\n\n3) No clearly modern objects are visible. The computer setup — CRT monitor, bulky keyboard, and mouse — is characteristic of the 1990s. There is no smartphone, tablet, or laptop.\n\n4) No physical damage or distortion is visible. The boy’s hands are properly positioned on the keyboard, and all objects are in their normal positions without any floating, merged, or extra limbs.",
+  "tokens": 198,
+  "seconds": 14.625
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young boy sitting at a wooden desk in a room with a window and curtains. He is wearing a white t-shirt with blue trim on the sleeves and blue shorts. On the desk, there is an open notebook with handwritten text, a pencil, and a white printer with a paper tray open. The boy is holding an older model silver flip phone with an antenna.\n\n3) The objects on the desk are not modern; the flip phone and the printer are from the early 2000s or earlier. There is no smartphone, tablet, laptop, or flat modern monitor visible.\n\n4) There is no physical damage or distortion visible. The boy’s hands are properly positioned holding the phone, and all objects are in their normal positions without any floating, merged, or extra limbs.",
+  "tokens": 188,
+  "seconds": 14.40700000000652
+ }
+]

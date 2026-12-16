@@ -1,0 +1,980 @@
+{
+  "1": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/41b67bafbd7848229a5e7388c4d8c15a",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 205.09637140000268,
+            "request_seconds": 419.4580065000009,
+            "vram_peak_bytes": 5364514816,
+            "ram_peak_bytes": 16261492736,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7183794176,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/41b67bafbd7848229a5e7388c4d8c15a/video.mp4",
+            "report": "FreeVideo/2026-12-03/41b67bafbd7848229a5e7388c4d8c15a/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "c725afe613fb49929c60f825cbdf2a5d"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "e3ea037d-9bca-43bf-a4d3-7e568d786e46",
+            "timestamp": 1796266522118
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "e3ea037d-9bca-43bf-a4d3-7e568d786e46",
+            "timestamp": 1796266522125
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "e3ea037d-9bca-43bf-a4d3-7e568d786e46",
+            "timestamp": 1796266947314
+          }
+        ]
+      ]
+    }
+  },
+  "2": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/effc63e355c740748ea49115c9f4d245",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 199.71580710000126,
+            "request_seconds": 403.4463157000009,
+            "vram_peak_bytes": 5364514816,
+            "ram_peak_bytes": 8488665088,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7139753984,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/effc63e355c740748ea49115c9f4d245/video.mp4",
+            "report": "FreeVideo/2026-12-03/effc63e355c740748ea49115c9f4d245/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "2f223a28a784455c8cf1ea42419e1b18"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "39fdddbb-be9e-4459-86df-a59b00bab092",
+            "timestamp": 1796266947891
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "39fdddbb-be9e-4459-86df-a59b00bab092",
+            "timestamp": 1796266947893
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "39fdddbb-be9e-4459-86df-a59b00bab092",
+            "timestamp": 1796267357403
+          }
+        ]
+      ]
+    }
+  },
+  "4": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/49f77923a1ae4ef69a7b1769a79589c5",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 184.495393600002,
+            "request_seconds": 396.4072636000001,
+            "vram_peak_bytes": 5364514816,
+            "ram_peak_bytes": 17198305280,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7183794176,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/49f77923a1ae4ef69a7b1769a79589c5/video.mp4",
+            "report": "FreeVideo/2026-12-03/49f77923a1ae4ef69a7b1769a79589c5/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "1b7fcfa592d34d3bb973edaae79b775f"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "09a6f83c-e61c-4e0c-b765-5ff1bcaf98b7",
+            "timestamp": 1796267358078
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "09a6f83c-e61c-4e0c-b765-5ff1bcaf98b7",
+            "timestamp": 1796267358079
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "09a6f83c-e61c-4e0c-b765-5ff1bcaf98b7",
+            "timestamp": 1796267759762
+          }
+        ]
+      ]
+    }
+  },
+  "5": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/f5ded530bd904b598691c854fec35988",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 186.93237899999986,
+            "request_seconds": 386.80509260000144,
+            "vram_peak_bytes": 5364514816,
+            "ram_peak_bytes": 8439717888,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7139753984,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/f5ded530bd904b598691c854fec35988/video.mp4",
+            "report": "FreeVideo/2026-12-03/f5ded530bd904b598691c854fec35988/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "b0aafd1226194054b1c59974e06c0200"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "555163df-bd08-49da-ac64-855e577c124b",
+            "timestamp": 1796267760006
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "555163df-bd08-49da-ac64-855e577c124b",
+            "timestamp": 1796267760008
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "555163df-bd08-49da-ac64-855e577c124b",
+            "timestamp": 1796268152060
+          }
+        ]
+      ]
+    }
+  },
+  "6": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/ef7703d2eb6c48bca25c54a0910069f1",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 178.0986799000002,
+            "request_seconds": 372.4038531999995,
+            "vram_peak_bytes": 5651824640,
+            "ram_peak_bytes": 8275046400,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7089422336,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/ef7703d2eb6c48bca25c54a0910069f1/video.mp4",
+            "report": "FreeVideo/2026-12-03/ef7703d2eb6c48bca25c54a0910069f1/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "736f78b6f1aa45898bd2811f25ecdb0d"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "d10c8901-483f-4c5f-94a9-cdfd17a6a164",
+            "timestamp": 1796268152365
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "d10c8901-483f-4c5f-94a9-cdfd17a6a164",
+            "timestamp": 1796268152367
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "d10c8901-483f-4c5f-94a9-cdfd17a6a164",
+            "timestamp": 1796268529710
+          }
+        ]
+      ]
+    }
+  },
+  "7": {
+    "done": true,
+    "outputs": {
+      "1": {
+        "images": [
+          {
+            "filename": "video.mp4",
+            "subfolder": "FreeVideo/2026-12-03/f21451ff263c4c1cb2be17dddb3de237",
+            "type": "output"
+          }
+        ],
+        "animated": [
+          true
+        ],
+        "freevideo_summary": [
+          {
+            "sample_seconds": 175.40855429999647,
+            "request_seconds": 384.94883930000105,
+            "vram_peak_bytes": 5351931904,
+            "ram_peak_bytes": 17165983744,
+            "ram_metric": "tree private working set",
+            "conditioning_cache_hit": false,
+            "gpu_budget_bytes": 7183794176,
+            "gpu_total_bytes": 8585216000,
+            "geometry": {
+              "width": 544,
+              "height": 960,
+              "fps": 24,
+              "requested_frames": 120,
+              "requested_seconds": 5,
+              "frames": 124,
+              "seconds": 5.166666666666667,
+              "latent_frames": 37,
+              "video_tokens": 18870,
+              "alignment": "Pinned H3 VAE: round up to 17*n+5 frames; no resampling or hidden resolution reduction.",
+              "sampling_plan": {
+                "version": 3,
+                "requested": true,
+                "enabled": true,
+                "mode": "vdn8-lbh-community3",
+                "base_steps": 8,
+                "refine_steps": 3,
+                "total_steps": 11,
+                "first": {
+                  "width": 288,
+                  "height": 480,
+                  "frames": 124
+                },
+                "second": {
+                  "width": 544,
+                  "height": 960,
+                  "frames": 124
+                },
+                "upscale_target": {
+                  "width": 576,
+                  "height": 960,
+                  "frames": 124
+                },
+                "crop": {
+                  "left": 16,
+                  "top": 0,
+                  "width": 544,
+                  "height": 960
+                },
+                "restart_seed_offset": 1,
+                "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+                "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+                "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+                "refine_schedule": "community-sigma3-v1",
+                "video_sigmas": [
+                  0.9035,
+                  0.6316,
+                  0.3158,
+                  0
+                ]
+              }
+            },
+            "sampling_plan": {
+              "version": 3,
+              "requested": true,
+              "enabled": true,
+              "mode": "vdn8-lbh-community3",
+              "base_steps": 8,
+              "refine_steps": 3,
+              "total_steps": 11,
+              "first": {
+                "width": 288,
+                "height": 480,
+                "frames": 124
+              },
+              "second": {
+                "width": 544,
+                "height": 960,
+                "frames": 124
+              },
+              "upscale_target": {
+                "width": 576,
+                "height": 960,
+                "frames": 124
+              },
+              "crop": {
+                "left": 16,
+                "top": 0,
+                "width": 544,
+                "height": 960
+              },
+              "restart_seed_offset": 1,
+              "upscaler_sha256": "043e5a48e161610ef6c3ea974645220354d06fa618abca15f76d084812eb55c2",
+              "audio_policy": "first_pass_preserved_with_audio_clock_conditioning",
+              "reason": "8 steps on a smaller canvas, learned latent upscale, then three independent refinement steps.",
+              "refine_schedule": "community-sigma3-v1",
+              "video_sigmas": [
+                0.9035,
+                0.6316,
+                0.3158,
+                0
+              ]
+            },
+            "low_memory": false,
+            "virtual_memory": false,
+            "thermal": null,
+            "power_limit": null,
+            "shared_gpu": null,
+            "reference_trims": [],
+            "preview": false,
+            "upscaled_preview": false,
+            "video": "FreeVideo/2026-12-03/f21451ff263c4c1cb2be17dddb3de237/video.mp4",
+            "report": "FreeVideo/2026-12-03/f21451ff263c4c1cb2be17dddb3de237/video.debug.json",
+            "result_cache_hit": false,
+            "report_id": "d9fa0cdfdb164ed8a596410360e6c15d"
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "976725f9-2315-4e6a-9c92-cbd633653bd6",
+            "timestamp": 1796268529949
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "976725f9-2315-4e6a-9c92-cbd633653bd6",
+            "timestamp": 1796268529950
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "976725f9-2315-4e6a-9c92-cbd633653bd6",
+            "timestamp": 1796268919894
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+# Shorts第4作「公園の午後」 制作指示書
+
+- 作成日: 2026-12-04
+- チャンネル: あのころ。 / もう一度、あの日の景色へ。
+- 準拠: 運営・制作仕様書 v1.0（優先順位3 / 1985・1995・2005比較 / Shorts仕様 / H3仕様 / 人間レビュー）
+- ステータス: 企画承認待ち / 生成前
+- 共通規範: `E:\yt-shorts-kit\docs\VIDEO_PRODUCTION_STANDARD.md` を正本とする。本指示書と外部の「運営・制作仕様書 v1.0」を優先する。制作オペレーションは `../OPERATIONS.md` を参照。
+
+## 1. 企画概要
+
+| 項目 | 内容 |
+|---|---|
+| タイトル | 公園の午後 |
+| 比較テーマ | 近所の公園で遊ぶ子供（3年代・同じ公園） |
+| 比較年 | 1985年 / 1995年 / 2005年 |
+| 形式 | 9:16 / 1080×1920目標 / 5秒×8カット＝40秒素材 / 編集後 約38秒 |
+| 音声 | ナレーションなし・会話なし・BGMのみ（生成音声は不採用・shorts-02/03と同判断） |
+| 生成 | H3 Standard・Text to Video（基準画像なし・shorts-03と同運用） |
+| 想定コスト | 5秒×8＝48クレジット（再生成別途） |
+| 舞台の連続性 | 架空「みどりが丘公園」— shorts-03「みどりが丘小学校」と同じ町（シリーズ世界観） |
+
+## 2. 共通舞台（3年代で統一する設計）
+
+架空の「みどりが丘公園」（1970年代開設・約3,000㎡）。みどりが丘小学校の裏手にある小さな街区公園。入口の石柱と案内板、中央の砂場、北側の鉄棒エリア、東側のブランコ・シーソー、西側の複合遊具エリア、南側のベンチと植え込みを共通配置とする。周辺は2階建ての低層住宅。年代の違いは**遊具の安全基準（2004年改正で複合遊具へ更新）・地面の仕上げ（裸土→ウッドチップ→防護マット）・子供の服装・遊び方**で表現する。看板の文字・ロゴは生成映像に入れない。
+
+## 3. 年代考証シート
+
+### 1985年
+- (a) 遊具: 鉄棒（2連）、ブランコ2基、シーソー1基、砂場（コンクリート縁）。地面は裸土と砂利。ベンチは木製・ペンキ剥げ。
+- (b) 服装: 半ズボン・ランニングシャツ（男子）、ワンピース・半袖（女子）、麦わら帽子・キャップ。靴は黒or白のスニーカー、裸足で砂場。
+- (c) 持ち物: 水筒（アルミ）、タオル、虫取り網、ビー玉。
+- (d) 時代性: キャッチボール、ゴム跳び、けん玉。携帯電話なし。自動販売機は公園外れ。
+- (e) 動作: 鉄棒にぶら下がる、ブランコを漕ぐ、砂場で山を作る。
+- (f) 時代錯誤注意: 複合遊具・安全マット・ロープ遊具は存在しない。現代の遊具色（赤黄青のビニール塗装）は避け、錆びた鉄色・木色を基調に。
+
+### 1995年
+- (a) 遊具: 基本は同じだが地面にウッドチップが敷き詰められ、一部にゴムマット。砂場に木製縁。
+- (b) 服装: Tシャツ＋半ズボンが一般的、スニーカー。帽子は減少傾向。
+- (c) 持ち物: 水筒（プラスチック）、スーパーボール、フリスビー。
+- (d) 時代性: サッカーボール遊びが増える。携帯電話は小学生にはほぼ無し。
+- (e) 動作: ボールを蹴る、ブランコ、砂場。
+- (f) 時代錯誤注意: スマートフォン絶対不可。2005年の複合遊具はまだ無い。
+
+### 2005年
+- (a) 遊具: **遊具安全基準強化（2004年）を反映** — 鉄棒は低く安全柵付き、複合遊具（ジャングルジム・ロープ・すべり台の複合）が新設。地面は防護マット/ウッドチップ全面敷設。ベンチ増設、夜間照明なし（当時はまだ少ない）。
+- (b) 服装: Tシャツ＋短パン or スカート、スニーカー。ランドセルではなく手提げかリュック。
+- (c) 持ち物: 水筒（ステンレス魔法瓶）、携帯電話は小学生にはほぼ無し（ガラケー普及期だが子供は持たない想定）。
+- (d) 時代性: ボール遊び・かくれんぼ・追いかけっこ。
+- (e) 動作: 複合遊具を登る、すべり台を降りる。
+- (f) 時代錯誤注意: iPhone（2007年）は絶対不可。LED遊具・タッチパネル・現代のカラフル遊具は禁止。
+
+## 4. カット割り（編集尺）
+
+| # | 編集尺 | 年代 | 構図 | 内容（単一アクション） | カメラ | 主な音 |
+|---|---|---|---|---|---|---|
+| 1 | 0:00–0:02 | 1985 | 公園全景 | 夕方の公園、木々と古い遊具のシルエット（フック） | Static | 遠くの子供の声、風 |
+| 2 | 0:02–0:07 | 1985 | 鉄棒エリア | 鉄棒で逆上がりする子供 | Static | 金属のきしみ、歓声 |
+| 3 | 0:07–0:12 | 1985 | ブランコ・砂場 | ブランコを漕ぐ子供 | Slow pan | ブランコのきしみ、砂の音 |
+| 4 | 0:12–0:17 | 1995 | 公園中央 | ボール遊びをする子供たち | Static | ボールの音、子供の声 |
+| 5 | 0:17–0:22 | 1995 | 砂場・シーソー | シーソーにまたがる子供 | Slow pan | シーソーの軋み、笑い声 |
+| 6 | 0:22–0:27 | 2005 | 複合遊具 | 複合遊具を登る子供 | Static | プラスチックの擦れる音 |
+| 7 | 0:27–0:32 | 2005 | すべり台 | すべり台を勢いよく降りる子供 | Static | 滑り台の音、足音 |
+| 8 | 0:32–0:38 | 共通 | 公園→住宅街 | 夕暮れの公園と住宅の明かり（余韻） | Slow dolly | 虫の声、遠くの子供の声 |
+
+備考: カット1は生成5秒のうち冒頭2秒だけを使う。カット8は終端フレーム保持で6秒に伸ばす（shorts-02/03と同じ編集）。
+
+## 5. H3生成プロンプト（カット単位）
+
+各カットを個別に生成する。生成後にナレーション・会話の混入、文字・ロゴの有無を必ず確認すること。
+
+### カット1
+
+Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1985. LOCATION: Midorigaoka Park, a fictional small neighborhood park of about 3,000 square meters behind Midorigaoka Elementary School, established in the 1970s; wide view from the park entrance showing old steel-and-wood playground equipment silhouettes (horizontal bar, swings, seesaw, sandpit) among mature trees, with low-rise houses beyond the fence. SEASON AND TIME: Early summer late afternoon moving toward evening, warm golden light through the leaves. SUBJECT: The quiet park at the end of the day, a few small children playing far in the distance near the old playground equipment. ACTION: A gentle breeze moves the leaves and a child on a swing moves slowly. CAMERA: Static wide shot. VISUAL STYLE: Photorealistic Japanese cinematic realism. Natural colors, realistic shadows and atmospheric depth. Avoid excessive sepia or artificial film damage. HISTORICAL ACCURACY: Objects, clothing, vehicles, architecture and technology appropriate to 1985. Old rusted steel playground equipment, bare dirt ground, wooden bench, no modern plastic playground equipment, no safety mats, no smartphones, no modern vehicles or signage. Do not introduce objects from later decades. RESTRICTIONS: No readable text. No brand logos. No recognizable copyrighted characters. No exaggerated facial expressions. No unnatural body movement. No sudden object changes. No camera shake. No narration or spoken words.
+
+### カット2
+
+Create a cinematic, photorealistic video of everyday life in Japan. FORMAT: Vertical 9:16 for YouTube Shorts. Natural cinematic lighting. Realistic Japanese architecture, streets, furniture and everyday objects. Calm, observational camera movement. No narration. No dialogue. No subtitles. No visible text. No logos or watermarks. ERA: 1985. LOCATION: The horizontal-bar area of Midorigaoka Park, a fictional small neighborhood park behind Midorigaoka Elementary School; two rusted steel bars side by side over bare dirt ground

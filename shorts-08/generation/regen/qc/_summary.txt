@@ -1,0 +1,29 @@
+=== shorts08_cutcut1_regen_vlm.txt ===
+1) Yes. Visible text includes: “味の素” (Aji no Su) on a hanging sign, “お菓子” (Okoji, meaning sweets) on the same sign, “お菓子” (Okoji) on a smaller sign, and “郵便局” (Yūbin-kyoku, post office) on a green post box. Also, “お菓子” (Okoji) is visible on a small sign near the entrance.
+
+
+
+=== shorts08_cutcut4_regen_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+
+
+=== shorts08_cutcut5_regen_vlm.txt ===
+1) Yes — the card has Chinese characters, including “银联” (UnionPay) and “信用卡” (Credit Card), and a small logo. The cash register has no visible brand name or text.
+
+
+
+=== shorts08_cutcut6_regen_vlm.txt ===
+1) Yes — visible text includes “Coca-Cola” logos on shelves, Japanese characters on signs (e.g., “お知らせ” — notice), and price tags (e.g., “¥590” on a sign near the door). Also, “7-Eleven” branding is visible on the store’s signage above the entrance.
+
+
+
+=== shorts08_cutcut7_regen_vlm.txt ===
+1) Yes — Japanese text is visible on a sign: “後払い” (later payment) and “3%” (3% discount), along with smaller text. A yellow sticker with “3%” is also on the cash register.
+
+
+
+=== shorts08_cutcut8_regen_vlm.txt ===
+1) Yes — a red vertical banner with Japanese characters (likely “きんぴら” or similar) and a small white sign with Japanese text are visible. The sign reads “きんぴら” and “お好み焼き” (kinnpira, okonomiyaki).
+
+

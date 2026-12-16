@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a light gray plastic shopping basket with metal handles resting on a wooden surface against a plain beige wall. There is no clothing, machines, or shops visible.\n\n3) No clearly modern objects such as smartphones, tablets, cars, or digital signage are visible.\n\n4) The basket appears intact with no visible physical damage or distortion.",
+  "tokens": 94,
+  "seconds": 6.73399999999674
+ }
+]

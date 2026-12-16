@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a school courtyard or pathway at dusk or early morning, with golden light. A child in a school uniform (white shirt, dark skirt, white socks, and sandals) walks away from the camera, carrying a dark blue backpack with a white logo or design on the front.\n\n3) No clearly modern objects are visible; the bicycles and building are typical of a school setting.\n\n4) Nothing looks physically broken or distorted. The child’s posture and the environment appear natural and undistorted.",
+  "tokens": 127,
+  "seconds": 10.843999999997322
+ }
+]

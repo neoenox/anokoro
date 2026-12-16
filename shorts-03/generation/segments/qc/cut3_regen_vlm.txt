@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young child in a school uniform (white short-sleeved shirt and dark skirt) with a black backpack, standing at a wooden counter outside a shop. The counter holds several large glass jars filled with colorful candies and trays of packaged sweets. The setting is a street with trees, parked bicycles, and a building with a yellow awning. The child is looking down at the sweets.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 141,
+  "seconds": 12.453000000037719
+ }
+]

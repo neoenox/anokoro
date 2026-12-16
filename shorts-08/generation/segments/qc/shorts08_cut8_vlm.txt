@@ -1,0 +1,8 @@
+[
+ {
+  "text": "1) Yes. Readable Japanese text on signs: “カリー専門店” (Curry Specialty Shop), “赤丸カリー” (Akamaru Curry), “お好み焼き” (Okonomiyaki), “寒天” (Kanten), “お好み焼き” (Okonomiyaki), “カレー” (Curry), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー專門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店",
+  "tokens": 600,
+  "truncated": true,
+  "seconds": 41.98499999998603
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a twilight or sunset view with a vibrant orange and purple sky. Silhouettes of tree branches and utility poles with wires are visible. A single streetlight is illuminated. No clothing, bags, or shops are visible.\n\n3) No clearly modern objects such as smartphones, tablets, cars, digital signage, or touchscreens are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 109,
+  "seconds": 8.187000000034459
+ }
+]

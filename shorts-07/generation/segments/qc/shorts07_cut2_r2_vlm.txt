@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — “Nintendo” is visible on the top right of the TV, and “Mitsubishi” is visible on the top right of the VCR.\n\n2) A person in a light blue long-sleeved shirt and dark pants is kneeling on a tatami mat, playing a video game with a Nintendo Entertainment System (NES) controller on a low wooden table. Behind them is a vintage CRT television, a VCR, and a stereo system on a wooden cabinet. A framed painting hangs on the wall.\n\n3) No — the scene contains only vintage electronics (CRT TV, VCR, NES console) and no modern devices.\n\n4) No — the objects appear intact and functional, with no visible damage or distortion.",
+  "tokens": 150,
+  "seconds": 10.297000000020489
+ }
+]

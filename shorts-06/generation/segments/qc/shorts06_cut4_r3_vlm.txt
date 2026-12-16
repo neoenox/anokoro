@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a small blue and red logo on the upper right chest of the white polo shirt, resembling a stylized animal head with a soccer ball pattern.\n\n2) The scene is a close-up of a person’s torso and hands. They are wearing a white polo shirt with a logo, dark blue trousers, and a black belt with a silver buckle. No bag or shop is visible.\n\n3) The person is holding a white handheld gaming console (resembling a Nintendo DS or similar) — not a smartphone or tablet.\n\n4) No physical damage or distortion is visible on the console or clothing.",
+  "tokens": 123,
+  "seconds": 9.71899999998277
+ }
+]

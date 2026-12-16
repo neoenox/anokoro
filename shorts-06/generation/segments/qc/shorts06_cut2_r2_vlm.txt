@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a close-up of a person’s hand pressing buttons on a green, vintage-style public payphone mounted on a wall next to a brick column. The person’s hand and forearm are visible, with a coiled green telephone cord extending from the phone. The person is wearing a dark-colored sleeve, but no full clothing or bag is visible.\n\n3) No clearly modern objects are visible. The payphone is an older, analog model with a keypad and a coin slot.\n\n4) The payphone appears to be in good condition, with no visible physical damage or distortion.",
+  "tokens": 143,
+  "seconds": 10.85899999999674
+ }
+]

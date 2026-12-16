@@ -1,0 +1,8 @@
+YouTube channel banner for "あのころ。". Generate the image with NO text at all.
+
+English prompt:
+Ultra-wide 16:9 YouTube channel banner photograph, 2560x1440. A quiet, refined cinematic interior of a Japanese apartment living room in warm late-afternoon light: tatami floor, low wooden table, a small bowl of fruit and a glass of barley tea, white lace curtain, window with a concrete apartment building and green trees outside. Soft natural light, faint dust motes, restrained amber and sage green / grey-blue palette, fine film grain, high detail, minimal and uncluttered. Keep the central area visually simple and slightly darker so channel-name text can be added later; no important subject near the top or bottom edges. Calm, premium editorial photography. No specific era, decade, or year is implied.
+
+NO text, NO letters, NO numbers, NO years, NO dates, NO Japanese characters, NO logo, NO watermark, NO people, NO captions, NO border, NO collage, no neon, no oversaturation, no heavy vignette.
+
+Do not depict or imply 1985, 1995, 2005, Showa, Heisei, or a comparison across years.

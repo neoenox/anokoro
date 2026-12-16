@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes. Visible text includes: “味の素” (Aji no Su) on a hanging sign, “お菓子” (Okoji, meaning sweets) on the same sign, “お菓子” (Okoji) on a smaller sign, and “郵便局” (Yūbin-kyoku, post office) on a green post box. Also, “お菓子” (Okoji) is visible on a small sign near the entrance.\n\n2) The scene is a street corner in Japan, featuring a traditional candy shop with wooden doors and a yellow awning. Inside, glass jars filled with colorful candies are displayed on shelves. A red post box stands on the sidewalk next to a green post office box. The shop’s interior has framed pictures and a light fixture. The street is paved, with a sidewalk and a curb. No people are visible in the frame.\n\n3) No clearly modern objects are visible. The post box and the shop’s signage are traditional in design.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 227,
+  "seconds": 16.71799999999348
+ }
+]

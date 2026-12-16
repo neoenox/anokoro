@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground with a metal slide, climbing structure, and safety surfacing. A child in a white t-shirt, blue skirt, and white sneakers is climbing a rope ladder. No bags or machines/shops are visible.\n\n3) No clearly modern objects like smartphones, tablets, cars, or digital signage are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 105,
+  "seconds": 8.672000000020489
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) Scene: A child in a Japanese school uniform (white short-sleeved shirt with navy trim, navy pleated skirt, white socks) stands on a sidewalk outside a house with sliding glass doors. The child has a blue and grey backpack with yellow trim. The setting appears to be a residential street in Japan, with bicycles parked nearby. The lighting suggests late afternoon or early evening, with warm, soft sunlight.\n\n3) No clearly modern objects (smartphone, tablet, digital signage, or modern car) are visible.\n\n4) No physical damage, distortion, or morphing is visible. The child’s posture and the objects in the scene appear natural and intact.",
+  "tokens": 160,
+  "seconds": 14.734000000011292
+ }
+]

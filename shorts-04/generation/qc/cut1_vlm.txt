@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a quiet, sunlit Japanese-style playground with sand, swings, a slide, and benches. In the background, residential houses with traditional architecture are visible. A few people are faintly visible in the distance, but their clothing and any bags are not discernible. There are no machines or shops visible.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 124,
+  "seconds": 10.64000000001397
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a child from behind, sitting at a wooden desk. The child wears a white t-shirt and blue jeans, barefoot. On the desk: a CRT monitor (with \"Samsung\" visible on the bezel), a silver flip phone, and a white printer. An open book with handwritten notes lies on the desk.\n\n3) No clearly modern objects. The CRT monitor, flip phone, and printer are from the early 2000s or earlier. The desk setup is typical of the 1990s–early 2000s.\n\n4) No physically broken or distorted elements. The child’s limbs are normal, objects are properly positioned, and no floating or merged elements are visible.",
+  "tokens": 174,
+  "seconds": 12.875
+ }
+]

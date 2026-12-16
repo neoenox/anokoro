@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a schoolyard or street at sunset, with warm, golden light. A child in a school uniform (white short-sleeved shirt, dark skirt, white socks) walks away from the camera, carrying a brown leather satchel-style backpack.\n\n3) No clearly modern objects are visible; bicycles and a metal gate are present, but no smartphones, tablets, or digital signage.\n\n4) Nothing looks physically broken or distorted; the image is clear and stable.",
+  "tokens": 122,
+  "seconds": 11.593000000008033
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese room with tatami mats and wooden furniture. A young child with short dark hair, wearing a grey long-sleeved shirt and blue jeans, sits cross-legged on a blue floral cushion. In front of them is a wooden table with a retro television set (with two antennas) displaying a cartoon of a boy and a dog. Below the TV is a vintage video game console (likely a Sega Master System) with a controller in the child’s hands. The room has wooden-framed sliding doors leading to an outdoor area.\n\n3) No clearly modern objects are visible. The television, console, and controller are vintage.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 169,
+  "seconds": 11.280999999959022
+ }
+]

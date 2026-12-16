@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young boy with short dark hair, wearing a white t-shirt and blue jeans, sitting at a wooden desk. On the desk: a CRT monitor (with a visible \"HP\" logo on the bezel), a white printer, a stack of papers, and a keyboard. Behind the desk, a wooden bookshelf holds books and a black router with four antennas. A window with sheer curtains is to the right, showing an outdoor view of hills and power lines.\n\n3) The monitor is a CRT (cathode-ray tube) monitor, typical of the 1990s, not a modern flat-screen. There is no smartphone, tablet, or laptop visible. The printer is an older model, likely from the 1990s or early 2000s.\n\n4) No objects are physically broken or distorted. There are no extra limbs, merged fingers, or floating objects. The boy’s posture and the objects are normal and consistent with the scene.",
+  "tokens": 229,
+  "seconds": 16.75
+ }
+]

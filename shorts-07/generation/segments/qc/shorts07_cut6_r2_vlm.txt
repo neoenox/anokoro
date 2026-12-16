@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a small, framed calligraphy piece on the wall has visible Japanese characters.\n\n2) The scene is a traditional Japanese room with tatami mats, a low wooden table, a floor lamp, and a TV on a stand. No clothing or bags are visible. The TV and its stand are modern electronics.\n\n3) Yes — the TV, its stand, and the air conditioner are clearly modern objects.\n\n4) No — no physical damage or distortion is visible.",
+  "tokens": 97,
+  "seconds": 7.561999999976251
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young boy in a white t-shirt and denim shorts sitting at a wooden desk, typing on a beige, bulky, CRT monitor and keyboard. On the desk, there is a white mouse, a stack of papers, and a printer on a shelf above the desk. The monitor is an older CRT model with a visible bezel and a small logo on the bottom bezel, but no brand name is legible. The printer is a beige and black desktop model, likely from the 1990s.\n\n3) No clearly modern objects are visible. The computer setup, including the CRT monitor, keyboard, mouse, and printer, is characteristic of the 1990s, not modern devices.\n\n4) There are no physically broken or distorted elements. The boy’s hands are properly positioned on the keyboard, and all objects are in their correct positions without any floating, merged, or extra limbs.",
+  "tokens": 213,
+  "seconds": 16.46899999998277
+ }
+]

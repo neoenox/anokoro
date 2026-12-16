@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is an outdoor paved path leading away from a school gate, flanked by a multi-story building on the left and a row of tall green trees on the right. The time of day appears to be late afternoon or early evening, with soft, warm lighting. The person is seen from behind, wearing a white short-sleeved shirt, a dark skirt, white socks, and black shoes, with a blue backpack.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or contemporary cars are visible.\n\n4) Nothing appears physically broken or distorted; the image is clear and stable.",
+  "tokens": 149,
+  "seconds": 13.921000000002095
+ }
+]

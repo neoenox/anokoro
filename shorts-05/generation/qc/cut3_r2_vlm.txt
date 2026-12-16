@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the book cover has Japanese text: “出町橋” (Dōchōbashi) and “第1巻” (Volume 1), along with a small illustration. The notebook has handwritten text, but it’s illegible.\n\n2) Scene: A young child with short black hair, wearing a light blue, short-sleeved, ruffled top, sits on a tatami mat at a wooden table in a warmly lit room with a window and curtains. On the desk: an open book (the one being read), a second open notebook with handwritten text, a pencil, and a small eraser. Behind the child, a wooden bookshelf holds many books and a small potted plant.\n\n3) No modern objects — no smartphones, tablets, laptops, or digital signage. The setting appears traditional, possibly Japanese, with wooden furniture and natural light.\n\n4) No physical distortions or anomalies — the child’s hands, fingers, and limbs are normal, and all objects are solidly placed without floating or merging.",
+  "tokens": 215,
+  "seconds": 17.57799999997951
+ }
+]

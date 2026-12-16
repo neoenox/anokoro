@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young boy with short dark hair, wearing a white t-shirt and blue denim shorts, sitting at a wooden desk. He is typing on a beige, bulky, CRT monitor with a matching keyboard and mouse. The monitor is an older, bulky CRT model with a visible bezel and a small control panel below the screen. There is a black Sega Genesis console on the desk, a stack of papers, and a pencil. A bookshelf with books is visible in the background, and a window with sheer curtains lets in natural light.\n\n3) No clearly modern objects are visible. The computer setup is vintage, consistent with 1985–1995 technology.\n\n4) No physical damage or distortion is visible. The boy’s hands are properly positioned on the keyboard, and all objects are grounded and correctly placed. There are no extra limbs, merged fingers, or floating objects.",
+  "tokens": 208,
+  "seconds": 15.26600000000326
+ }
+]

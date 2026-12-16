@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes, the child's arms, legs, and hands are anatomically connected and physically plausible.  \n2) No, the child does not pass through or intersect with the equipment; there is no clipping or impossible overlap.  \n3) No, there are no extra limbs, fused fingers, distorted faces, or melted textures.  \n4) No readable text, logos, or clearly modern objects are visible.",
+  "tokens": 84,
+  "seconds": 6.546999999991385
+ }
+]

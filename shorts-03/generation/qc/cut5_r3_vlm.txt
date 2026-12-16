@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — “Coca-Cola” logo is visible on the vending machine’s lower display panel.\n\n2) The vending machine is a modern, upright, white, digital-style machine with a glass front and multiple product rows. It has a “Coca-Cola” logo on its lower display panel.\n\n3) Scene: A sidewalk next to a tree-lined street, with a concrete wall and a trash can nearby. The child is wearing a school uniform — a white short-sleeved shirt with navy blue trim, a navy blue pleated skirt, white socks with blue stripes, and white shoes. They carry a beige backpack with shoulder straps.\n\n4) No visible distortion or modern artifacts — the image appears clean and realistic, with natural lighting and no digital glitches.",
+  "tokens": 155,
+  "seconds": 15.09299999999348
+ }
+]

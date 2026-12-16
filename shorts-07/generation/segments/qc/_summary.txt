@@ -1,0 +1,63 @@
+=== shorts07_cut1_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and a window with curtains. A vintage television set sits on a wooden stand. No clothing or bags are visible. The room contains no shops or machines.
+
+3) No clearly modern objects are visible. The television is vintage, and the room’s decor is traditional.
+
+4) No physical damage or distortion is visible in the frame.
+
+=== shorts07_cut2_vlm.txt ===
+1) Yes — the red label on the game cartridge has Japanese characters (likely “スーパーファミコン” — Super Famicom, though partially obscured). The TV brand “SONY” is visible on its lower bezel. The top of the TV has a small, partially visible label with Japanese text.
+
+2) Scene: A young boy with short black hair, wearing a plain white t-shirt, is crouching on a tatami mat in a traditional Japanese room. He is inserting a game cartridge into a gray and black Super Famicom console. Behind him is a CRT television with a wooden frame, and a framed photo sits on a wooden side table. The room has warm, dim lighting.
+
+3) No clearly modern objects. The console and TV are retro (1990s-era). No smartphones, ta
+
+=== shorts07_cut3_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+2) The scene is a traditional Japanese room with tatami mats and wooden furniture. A young child with short dark hair, wearing a grey long-sleeved shirt and blue jeans, sits cross-legged on a blue floral cushion. In front of them is a wooden table with a retro television set (with two antennas) displaying a cartoon of a boy and a dog. Below the TV is a vintage video game console (likely a Sega Master System) with a controller in the child’s hands. The room has wooden-framed sliding doors leading to an outdoor area.
+
+3) No clearly modern objects are visible. The television, console, and controller ar
+
+=== shorts07_cut4_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+2) The scene is a traditional Japanese room with tatami mats, a low wooden table, a floor lamp, and a vintage CRT television on a stand. The television has a small black antenna on top. There is a blue cushion with a floral pattern partially visible in the foreground. No clothing or bags are visible. No shops or machines are visible.
+
+3) No clearly modern objects are visible. The television and its stand are vintage.
+
+4) No physical damage or distortion is visible.
+
+=== shorts07_cut5_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+2) The scene is a traditional Japanese room with tatami mats. A child with short black hair, wearing a light gray short-sleeved shirt and khaki shorts, sits cross-legged on a blue and white patterned cushion. The child is facing a wooden coffee table with a black video game console on it. Behind the child is a dark wooden bookshelf with books and framed photos, and a vintage CRT television on a wooden stand with a small antenna on top. The room has wooden walls, a floral curtain, and framed artwork on the wall.
+
+3) No clearly modern objects are visible. The television and video game console are vint
+
+=== shorts07_cut6_r2_vlm.txt ===
+1) Yes — a small, framed calligraphy piece on the wall has visible Japanese characters.
+
+2) The scene is a traditional Japanese room with tatami mats, a low wooden table, a floor lamp, and a TV on a stand. No clothing or bags are visible. The TV and its stand are modern electronics.
+
+3) Yes — the TV, its stand, and the air conditioner are clearly modern objects.
+
+4) No — no physical damage or distortion is visible.
+
+=== shorts07_cut7_r2_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and a CRT television on a wooden stand. A child with short dark hair, wearing a white long-sleeved shirt and dark pants, sits cross-legged on a patterned cushion. On the table is a black electronic device (possibly a game console or media player) and a small tray with a piece of food. A framed photo and a potted plant sit on the TV stand. The room has a window with patterned curtains and an air conditioner mounted on the wall.
+
+3) The CRT television is a clearly modern object from the 1980s–2000s, but no smartphones, t
+
+=== shorts07_cut8_vlm.txt ===
+1) Yes — a single line of Japanese characters is visible on a scroll hanging on the wall above the TV.
+
+2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and blue floral cushions. A vintage television sits on a stand, and a wooden cabinet holds books and framed pictures. No clothing or bags are visible. No machines or shops are visible.
+
+3) No clearly modern objects are visible — the television and furniture are vintage.
+
+4) No physical damage or distortion is visible.

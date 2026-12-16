@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Japanese text is visible on a sign: “後払い” (later payment) and “3%” (3% discount), along with smaller text. A yellow sticker with “3%” is also on the cash register.\n\n2) A young child with short dark hair, wearing a light-colored long-sleeved shirt and dark pants, stands at a checkout counter. The child holds a credit card. A white plastic shopping basket sits on the counter. Behind the child is an older model cash register with a small screen and keypad.\n\n3) No — the cash register is an older, non-touchscreen model with a physical keypad and screen. No smartphones, tablets, or digital signage are visible.\n\n4) No — the cash register and surrounding objects appear intact and undistorted.",
+  "tokens": 163,
+  "seconds": 24.25
+ }
+]

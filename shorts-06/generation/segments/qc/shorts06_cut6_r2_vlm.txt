@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — “Irisa” and “F10” are visible on the phone’s screen bezel.\n\n2) The scene is outdoors, against a textured wall with a sidewalk and sparse greenery. The person’s hands are visible, holding the phone; no clothing or bag is visible.\n\n3) No — the phone is a flip-style mobile phone from the early 2000s, not a modern smartphone or tablet.\n\n4) No — the phone is intact and functional, with no visible damage or distortion.",
+  "tokens": 110,
+  "seconds": 8.438000000023749
+ }
+]

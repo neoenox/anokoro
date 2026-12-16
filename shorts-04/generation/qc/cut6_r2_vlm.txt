@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes, the child’s arms, legs, and hands are anatomically connected and proportionally aligned with the body.\n2) No, the child is not passing through or intersecting with the equipment; their body is correctly positioned on and interacting with the ladder structure.\n3) No, there are no extra limbs, fused fingers, distorted face, or melted textures visible.\n4) No readable text, logos, or clearly modern objects are visible in the image.",
+  "tokens": 95,
+  "seconds": 7.562999999994645
+ }
+]

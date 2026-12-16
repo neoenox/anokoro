@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>あのころ。 バックグラウンド状況</title>
+<style>
+  body { font-family: "Yu Gothic", sans-serif; background:#14161a; color:#e8e8e8; margin:24px; }
+  h1 { font-size:20px; }
+  #updated { color:#9aa; font-size:13px; margin-bottom:12px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th,td { border-bottom:1px solid #2a2d33; padding:6px 10px; text-align:left; }
+  th { color:#9aa; font-weight:normal; }
+  .succeeded{color:#7fd18b}.running{color:#f0c36d}.waiting{color:#8ab4f8}.failed,.cancelled{color:#ef8a8a}
+  .generate{color:#c9b8f0}.vlm{color:#8fd0d8}
+</style>
+</head>
+<body>
+<h1>あのころ。 — 生成キュー状況</h1>
+<div id="updated">読み込み中…</div>
+<table>
+<tr><th>時刻(JST)</th><th>種別</th><th>ラベル</th><th>状態</th></tr>
+<tbody id="rows"></tbody>
+</table>
+<script>
+function jst(iso){
+  if(!iso) return '';
+  const d = new Date(iso.endsWith('Z') ? iso : iso+'Z');
+  if(isNaN(d)) return iso;
+  return d.toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',hour12:false});
+}
+async function load(){
+  try{
+    const r = await fetch('status.json?t='+Date.now());
+    const d = await r.json();
+    document.getElementById('updated').textContent = '最終更新: '+jst(d.updated)+' JST'+(d.error?(' / エラー: '+d.error):'');
+    const tb = document.getElementById('rows'); tb.innerHTML='';
+    for(const j of (d.jobs||[])){
+      const tr = document.createElement('tr');
+      tr.innerHTML = '<td>'+jst(j.time)+'</td><td class="'+j.kind+'">'+j.kind+'</td><td>'+j.label+'</td><td class="'+j.status+'">'+j.status+'</td>';
+      tb.appendChild(tr);
+    }
+  }catch(e){ document.getElementById('updated').textContent='status.json 読み込み失敗: '+e; }
+}
+load(); setInterval(load, 30000);
+</script>
+</body>
+</html>

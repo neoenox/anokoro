@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese room with tatami mats and a wooden table. A person in a cream-colored long-sleeved top and grey pants is seated cross-legged. On the table are a notepad, a black corded phone with a base station, and a small black device with a circular cutout. No bags are visible.\n\n3) The phone is a corded, older-style mobile phone (not modern smartphone or tablet). No modern cars, digital signage, or touchscreens are visible.\n\n4) No objects appear physically broken or distorted.",
+  "tokens": 138,
+  "seconds": 10.828000000037719
+ }
+]

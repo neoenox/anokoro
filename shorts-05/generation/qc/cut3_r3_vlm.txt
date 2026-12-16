@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit room with a child sitting at a wooden desk, reading a book. The child wears a sleeveless blue and white striped dress. On the desk: a green desk lamp, a pencil, an eraser, and a notebook with handwritten notes. A bookshelf with books is visible to the left.\n\n3) No clearly modern objects are visible. The desk lamp, books, and notebook are traditional.\n\n4) No physical damage or distortions are visible. The child’s posture and the objects are normal and intact.",
+  "tokens": 135,
+  "seconds": 10.686999999976251
+ }
+]

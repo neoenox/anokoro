@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a single line of Japanese characters is visible on a scroll hanging on the wall above the TV.\n\n2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and blue floral cushions. A vintage television sits on a stand, and a wooden cabinet holds books and framed pictures. No clothing or bags are visible. No machines or shops are visible.\n\n3) No clearly modern objects are visible — the television and furniture are vintage.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 106,
+  "seconds": 8.84299999999348
+ }
+]

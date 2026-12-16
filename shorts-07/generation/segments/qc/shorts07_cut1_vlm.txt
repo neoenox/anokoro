@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese room with tatami mats, a low wooden table, and a window with curtains. A vintage television set sits on a wooden stand. No clothing or bags are visible. The room contains no shops or machines.\n\n3) No clearly modern objects are visible. The television is vintage, and the room’s decor is traditional.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 109,
+  "seconds": 8.03100000001723
+ }
+]

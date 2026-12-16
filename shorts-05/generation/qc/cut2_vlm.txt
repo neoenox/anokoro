@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit, traditional Japanese-style room with wooden furniture. A young boy with short dark hair, wearing a light blue short-sleeved shirt and matching shorts, is seated at a wooden desk, writing in a notebook with a pencil. On the desk are stacked books, a blue pencil case, an eraser, and a small stack of papers. Behind him, a vintage-style green fan stands near a window with sheer curtains, through which a traditional Japanese house and greenery are visible.\n\n3) There are no clearly modern objects. The fan, desk, and books are vintage or traditional in style.\n\n4) No physical damage or distortion is visible. The boy’s posture and the objects are normal and intact.",
+  "tokens": 173,
+  "seconds": 29.26600000000326
+ }
+]

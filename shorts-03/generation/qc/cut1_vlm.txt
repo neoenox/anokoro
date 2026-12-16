@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is an empty classroom, likely during late afternoon or early evening, as indicated by the warm, angled sunlight streaming through large windows. There are no people visible, so no clothing or belongings can be described.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or contemporary cars are visible.\n\n4) Nothing appears physically broken or distorted. The scene is static and shows no morphing or unusual physical anomalies.",
+  "tokens": 113,
+  "seconds": 11.875
+ }
+]

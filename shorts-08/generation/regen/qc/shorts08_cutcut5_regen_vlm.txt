@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the card has Chinese characters, including “银联” (UnionPay) and “信用卡” (Credit Card), and a small logo. The cash register has no visible brand name or text.\n\n2) The scene is a checkout counter in a store. A person wearing a blue apron (likely a cashier or employee) has their hands on the counter. A credit card lies on the counter. In the background, shelves with products are visible. The counter has a cash register and a small blue stamp pad.\n\n3) No clearly modern objects like smartphones, tablets, or digital signage are visible. The cash register is an older, non-touchscreen model.\n\n4) No physical damage or distortion is visible. The card and counter appear intact.",
+  "tokens": 154,
+  "seconds": 11.64100000000326
+ }
+]

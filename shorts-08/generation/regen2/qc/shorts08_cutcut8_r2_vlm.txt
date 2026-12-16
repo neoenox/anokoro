@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a street at dusk or dawn, with a glowing streetlamp in the foreground, silhouetted trees, and power lines against a sky transitioning from deep purple to orange. There is no visible clothing, bags, or shops.\n\n3) No clearly modern objects such as smartphones, tablets, cars, or digital signage are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 108,
+  "seconds": 7.686999999976251
+ }
+]

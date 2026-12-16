@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The desk has a wooden surface with a notebook and a pen resting on it. There is no computer, monitor, phone, or printer visible.\n\n3) No clearly modern objects are present. The television is an older CRT model, and the fan is a vintage-style electric fan. The room’s aesthetic suggests a retro or vintage setting, not a modern one.\n\n4) There are no physically broken or distorted elements. All objects appear intact and properly positioned. There are no extra limbs, merged fingers, or floating objects.",
+  "tokens": 130,
+  "seconds": 10.23499999998603
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a red sign with Japanese characters (likely “お好み焼き” — okonomiyaki) is visible on the right, and a small white sign on the pole near the red mailbox has faint, unreadable text.\n\n2) The scene is a quiet, sunlit urban sidewalk lined with trees and buildings. A red mailbox stands on the left, next to a lamppost. The buildings are traditional Japanese-style with tiled roofs and wooden facades. No people, clothing, or bags are visible. No shops or machines are clearly identifiable.\n\n3) No modern objects are visible — no smartphones, tablets, digital signage, or touchscreen devices.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 147,
+  "seconds": 10.485000000044238
+ }
+]

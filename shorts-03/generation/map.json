@@ -1,0 +1,49 @@
+{
+ "1": {
+  "id": "jdaade76cb893",
+  "status": "waiting"
+ },
+ "2": {
+  "id": "j5c613a5f3dda",
+  "status": "waiting"
+ },
+ "3": {
+  "id": "jf39d3c4ee5ae",
+  "status": "waiting"
+ },
+ "4": {
+  "id": "j2899a229229c",
+  "status": "waiting"
+ },
+ "5": {
+  "id": "jdeac920b172a",
+  "status": "waiting"
+ },
+ "6": {
+  "id": "j30ced1b1c4db",
+  "status": "waiting"
+ },
+ "7": {
+  "id": "jef7715c34e35",
+  "status": "waiting"
+ },
+ "8": {
+  "id": "j1e63d814ba15",
+  "status": "waiting"
+ },
+ "5r2": {
+  "id": "j51e0b6386c90",
+  "status": "waiting",
+  "note": "regen: vending machine had Coca-Cola/7UP logos + readable text"
+ },
+ "5r3": {
+  "id": "jfaf9112e74f4",
+  "status": "waiting",
+  "note": "regen2: side-angle old bottle machine, no logos/text"
+ },
+ "5r4": {
+  "id": "j76f01076c86a",
+  "status": "waiting",
+  "note": "regen3: machine front away from camera"
+ }
+}

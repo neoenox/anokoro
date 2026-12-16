@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a dimly lit room at dusk, with a vintage cream-colored rotary telephone on a dark wooden table. A small notepad and pen lie beside it. A person’s legs in light blue pants are visible at the bottom right. The background shows a window with patterned curtains and a view of a softly lit outdoor scene. No bags or shops are visible.\n\n3) No clearly modern objects are present; the telephone is vintage.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 125,
+  "seconds": 10.828000000037719
+ }
+]

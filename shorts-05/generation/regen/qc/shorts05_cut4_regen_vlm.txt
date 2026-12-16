@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a modestly furnished room with tatami flooring. A young child with short dark hair, wearing a white t-shirt, blue shorts, and white sneakers with black stripes, sits at a wooden desk. On the desk is an open book with handwritten notes and a pencil. Behind the child is a vintage CRT television with two antennas, atop which sits a red box (possibly a VCR or cassette player). To the left is a wooden bookshelf filled with books and a small container holding pens or pencils. The child is seated on a wooden chair.\n\n3) No clearly modern objects are visible. The television and the VCR/cassette player are vintage analog devices.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 176,
+  "seconds": 15.280999999959022
+ }
+]

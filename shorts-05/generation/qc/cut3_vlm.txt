@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit, traditional Japanese-style room with tatami flooring and wooden furniture. The child, wearing a light-colored dress with a blue floral pattern and puffy sleeves, is seated at a wooden desk. On the desk are two open books (one with a small photograph on the page), a pencil, and an eraser. The child is writing in a notebook.\n\n3) There are no modern objects visible. The scene is entirely traditional, with no smartphones, tablets, laptops, or digital devices.\n\n4) There is no physical damage, distortion, or anomalies — no extra limbs, merged fingers, or floating objects. The child’s posture and the objects are normal and clearly defined.",
+  "tokens": 167,
+  "seconds": 29.171999999991385
+ }
+]

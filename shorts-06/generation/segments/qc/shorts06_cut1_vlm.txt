@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Japanese characters are visible on signs: “おでん” (oden) and “お好み焼き” (okonomiyaki) on a red sign, and “おでん” on a vertical sign. The phone booth has “KOKUSAI” (Kokusai) printed on its top.\n\n2) Scene: A quiet Japanese street at dusk, with traditional tiled-roof houses, a green telephone booth, a red mailbox, and a small shop with an awning. A calico cat walks on the pavement. The shop displays goods on a rack and has signs with Japanese text. No people are visible.\n\n3) No clearly modern objects — the phone booth is vintage-style, and no smartphones, tablets, or digital signage are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 171,
+  "seconds": 15.562999999965541
+ }
+]

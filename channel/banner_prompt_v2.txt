@@ -1,0 +1,14 @@
+YouTubeチャンネル「あのころ。」用バナー（2560x1440 / 16:9）の生成プロンプト
+
+■ 日本語プロンプト
+1985年ごろの日本の団地の居間から窓を望む、静かな写実的な風景写真。手前は畳の部屋と低い木の座卓、小さな果物の鉢と麦茶のグラス。白いカーテン、窓の外にはコンクリートの団地のベランダと洗濯物、木々の緑。午後遅くの柔らかい光、空気中の細かなちり、アンバーとセージグリーン・グレーブルーを中心とした落ち着いた色調、細かいフィルム粒子。構図はミニマルで、中央からやや左寄りのエリアを少し暗め・すっきり空けておく（後からチャンネル名の文字を配置するため）。上下の端に重要なモチーフを置かない。高精細だがごちゃつかない、上質で静かなシネマティック写真。
+
+文字・ロゴ・透かし・人物・キャプション・フレーム・コラージュは一切入れない。
+
+■ English prompt (copy/paste)
+Ultra-wide 16:9 YouTube channel banner photograph, 2560x1440. A quiet, refined cinematic view from a 1985 Japanese danchi apartment living room toward the window: tatami floor, low wooden table, a small bowl of fruit and a glass of barley tea, white curtain, concrete apartment blocks and laundry on balconies outside, green trees. Soft late-afternoon daylight, faint dust motes, restrained amber, sage green and grey-blue palette, fine 35mm film grain, high detail, minimal and uncluttered. Keep the central area visually simple and slightly darker so channel-name text can be added later; no important subject near the top or bottom edges. Calm, premium editorial photography, nostalgic but never kitschy.
+
+NO text, NO letters, NO Japanese characters, NO logo, NO watermark, NO people, NO captions, NO subtitle, NO border, NO collage, no neon, no oversaturation, no heavy vignette.
+
+■ Negative prompt (共通)
+text, letters, Japanese characters, title, caption, subtitle, logo, watermark, signature, people, face, hands, clutter, neon, glossy plastic, oversaturated colors, dark vignette, heavy blur, distorted perspective, UI, border, low resolution, AI artifacts

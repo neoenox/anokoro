@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a sunny playground in a residential neighborhood with grass, wood chips, swings, and a sandbox. Three children in white shirts and dark bottoms (two boys, one girl) are playing with a soccer ball. A fourth child in a white shirt and dark skirt stands near the swings. In the background, there are houses, a tree, and a parked blue car.\n\n3) No clearly modern objects like smartphones, tablets, digital signage, or touchscreen devices are visible. The car is a conventional sedan.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 142,
+  "seconds": 15.51600000000326
+ }
+]

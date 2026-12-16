@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the brand name \"Pentax\" is visible on the phone's top bezel.\n\n2) The scene is indoors, with a wooden table and a frosted glass window in the background. A hand holds a beige, older-model cordless phone with an antenna. On the table, there's a notepad with a pen. No clothing or bags are visible.\n\n3) No clearly modern objects — the phone is an older, non-smartphone model with a physical keypad and antenna.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 114,
+  "seconds": 8.84399999998277
+ }
+]

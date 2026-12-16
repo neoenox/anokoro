@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a dimly lit traditional Japanese room with tatami mats, a low wooden table, and blue cushions. A vintage CRT television with two antennas is on a stand, displaying a colorful animated scene. Outside the large sliding glass door, traditional Japanese houses and a sunset are visible. The room has a ceiling light fixture and an air conditioning unit mounted on the wall.\n\n3) No clearly modern objects are visible. The television is vintage, and the room’s furnishings and architecture are traditional.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 138,
+  "seconds": 9.922000000020489
+ }
+]

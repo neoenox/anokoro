@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a quiet residential street in Japan at dusk, with a multi-story building (possibly a school or office) at the end. Traditional Japanese houses line both sides, and bicycles are parked on the right. There are no people visible, so no clothing or belongings can be described.\n\n3) No clearly modern objects like smartphones, tablets, cars, or digital signage are visible.\n\n4) Nothing appears physically broken or distorted. The image is clear and stable.",
+  "tokens": 119,
+  "seconds": 11.718999999997322
+ }
+]

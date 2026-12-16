@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Japanese characters are visible on the shop’s paper sign, on the framed poster inside, and on the green telephone booth (which reads “電話” — phone). The red postbox has no readable text.\n\n2) The scene is a narrow street in Japan, likely a historic district, with a traditional wooden shopfront displaying confectionery in glass jars and on shelves. The shop has a paper sign hanging from the door, and a framed poster with Japanese characters. A red British-style postbox stands beside the shop. In the background, a green telephone booth with Japanese characters is visible. A person in casual clothing walks away in the distance. No bags or machines are clearly visible.\n\n3) No — there are no smartphones, tablets, digital signage, or touchscreen devices visible.\n\n4) No — no objects appear physically broken or distorted.",
+  "tokens": 173,
+  "seconds": 12.96899999998277
+ }
+]

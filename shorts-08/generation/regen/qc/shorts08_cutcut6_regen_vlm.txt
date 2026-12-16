@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — visible text includes “Coca-Cola” logos on shelves, Japanese characters on signs (e.g., “お知らせ” — notice), and price tags (e.g., “¥590” on a sign near the door). Also, “7-Eleven” branding is visible on the store’s signage above the entrance.\n\n2) The scene is the storefront of a 7-Eleven convenience store, viewed from outside. Inside, shelves are stocked with snacks, drinks, and other goods. A self-checkout machine with a touchscreen is visible. The store has bright fluorescent lighting and red-and-white branding. No people are visible. Clothing or bags are not visible.\n\n3) Yes — the self-checkout machine has a touchscreen interface. The store’s interior features modern fluorescent lighting and digital signage (e.g., price tags and promotional signs).\n\n4) No — the glass doors, shelves, and interior fixtures appear intact and undistorted. The store’s lighting and signage are functioning normally.",
+  "tokens": 208,
+  "seconds": 19.5
+ }
+]

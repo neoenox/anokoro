@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a red and white logo with Japanese characters and “¥150” is visible on the vending machine’s lower left panel.\n\n2) A young girl in a Japanese school uniform (white short-sleeved shirt with navy trim, navy pleated skirt, white socks with navy stripes, and white sneakers) stands beside a white vending machine. She has a blue backpack with orange trim and a red ribbon tied to it. The setting is an outdoor sidewalk next to a building, with trees and parked bicycles in the background.\n\n3) No — the vending machine is a standard mechanical type with buttons and a coin slot, not a touchscreen or digital display. No smartphones, tablets, or modern cars are visible.\n\n4) No — the vending machine, backpack, and surrounding environment appear intact and undistorted.",
+  "tokens": 167,
+  "seconds": 14.51500000001397
+ }
+]

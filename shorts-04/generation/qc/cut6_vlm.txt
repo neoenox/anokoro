@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground with a child in a white t-shirt and blue skirt climbing a rope ladder. The playground equipment includes a slide, climbing structures, and a rope ladder. The ground is covered with green and brown safety surfacing. In the background, residential houses with tiled roofs and trees are visible.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the equipment or surroundings.",
+  "tokens": 124,
+  "seconds": 11.594000000011874
+ }
+]

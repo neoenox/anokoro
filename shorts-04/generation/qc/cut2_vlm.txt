@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is an outdoor playground with dirt ground, green fencing, and residential houses in the background. A person is upside down on parallel bars, wearing blue shorts and orange socks with white soles. No bags or machines/shops are visible.\n\n3) No clearly modern objects like smartphones, tablets, cars, digital signage, or touchscreens are visible.\n\n4) The parallel bars show some rust, and the ground has cracks, but nothing is clearly broken or distorted.",
+  "tokens": 120,
+  "seconds": 71.0
+ }
+]

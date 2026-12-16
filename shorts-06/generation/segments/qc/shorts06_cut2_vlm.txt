@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Japanese characters are visible on a sign above the phone: “ずかうら 思北寺” (Zukura Shibukita), likely a location or business name. The phone’s keypad has numbers, and there’s a small sticker with unreadable text.\n\n2) The scene is an urban street in Japan, with a green public payphone mounted on a post. A person in a light blue striped shirt is partially visible on the right. In the background, there’s a red mailbox, a “No Parking” sign, and storefronts with warm lighting.\n\n3) No — the phone is a vintage rotary-style payphone with a coiled cord, and no modern devices are visible.\n\n4) No — the phone appears functional, though it’s weathered with some rust and wear. The green paint is faded, and the keypad is slightly worn, but nothing is physically broken or distorted.",
+  "tokens": 187,
+  "seconds": 30.32900000002701
+ }
+]

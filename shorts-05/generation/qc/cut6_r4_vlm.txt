@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit home study. A child with short dark hair, wearing a white t-shirt and blue denim shorts, sits at a wooden desk. On the desk: a white printer, a pencil, and a paper with printed text (likely homework or a worksheet). Behind the child, a window with sheer curtains lets in soft light, and a bookshelf filled with books is visible.\n\n3) No clearly modern objects are visible. The printer is a standard desktop model, not a smartphone, tablet, laptop, or flat modern monitor.\n\n4) No physical damage, extra limbs, merged fingers, floating objects, or objects passing through the body are visible. The image is clean and well-composed.",
+  "tokens": 169,
+  "seconds": 12.937000000005355
+ }
+]

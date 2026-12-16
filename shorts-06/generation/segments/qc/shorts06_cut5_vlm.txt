@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a traditional Japanese-style room with tatami mats and a wooden low table. On the table is a white electronic device (possibly a voice recorder or small speaker), a notepad, and a pen. A person’s legs (wearing dark pants and a light-colored sweater) are visible in the lower right corner. The person is holding a white remote control. Outside, through a sliding glass door with sheer curtains, greenery is visible.\n\n3) The white electronic device on the table is a modern object, likely a digital device. The remote control is also modern. No smartphones, tablets, or digital signage are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 167,
+  "seconds": 12.375
+ }
+]

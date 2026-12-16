@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young child in a school uniform (white short-sleeved shirt with navy trim, navy skirt, white socks) standing on a sidewalk outside a traditional Japanese house with wooden sliding doors. The child has a beige backpack with blue straps and is wearing tan sandals. A pair of sandals lies on the ground near a doormat. In the background, a row of bicycles is parked along the street, and there are trees and utility poles.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 152,
+  "seconds": 14.313000000023749
+ }
+]

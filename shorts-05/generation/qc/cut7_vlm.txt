@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) Scene: A young boy sits at a wooden desk in a traditional Japanese room with tatami mats, a large window with sheer curtains, and a bookshelf. He wears a striped short-sleeve shirt and denim shorts. On the desk: a CRT monitor, a CRT-style computer (with a bulky case), a keyboard, a pen, and an open notebook. He holds a black, older-style mobile phone (likely a flip phone or early cordless phone) in his hands.\n\n3) No clearly modern objects. The computer and monitor are CRT (cathode-ray tube) types, typical of the 1980s–1990s. The phone is also vintage, not a smartphone or tablet. The printer is a bulky, older model.\n\n4) No physically broken or distorted elements. The boy’s limbs, fingers, and objects are all properly formed and positioned. No objects appear to pass through or merge with the body.",
+  "tokens": 220,
+  "seconds": 16.375
+ }
+]

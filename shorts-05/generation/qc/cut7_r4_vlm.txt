@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit room with a wooden desk. A child with short dark hair, wearing a sleeveless checkered dress, sits at the desk holding an old flip phone. On the desk: an open notebook with handwritten text, a pencil, and a white printer. Behind the child, a window with sheer curtains lets in soft natural light, and a bookshelf with books is visible to the left.\n\n3) The phone is an older flip phone, not a modern smartphone or tablet. The printer is a white, compact desktop model, typical of the 2000s. No other modern devices are visible.\n\n4) No objects are physically broken or distorted. The child’s limbs and hands are properly formed, and all objects are in normal, grounded positions.",
+  "tokens": 183,
+  "seconds": 13.26600000000326
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a young child with short black hair, wearing a dark blue long-sleeved shirt, sitting at a low wooden table on a tatami mat. The child is inserting a game cartridge into a retro-style Nintendo Entertainment System (NES) console. The console is gray and white, with a power cord visible. The background is a plain, warm-toned wall.\n\n3) No clearly modern objects are visible. The console is a vintage gaming system.\n\n4) No physical damage or distortion is visible on the console or the child’s clothing.",
+  "tokens": 137,
+  "seconds": 9.90600000001723
+ }
+]

@@ -1,0 +1,37 @@
+=== shorts08_cut1_vlm.txt ===
+1) Yes — Japanese characters are visible on the shop’s paper sign, on the framed poster inside, and on the green telephone booth (which reads “電話” — phone). The red postbox has no readable text.
+
+
+
+=== shorts08_cut2_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+
+
+=== shorts08_cut3_vlm.txt ===
+1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.
+
+
+
+=== shorts08_cut4_vlm.txt ===
+1) Yes — Japanese text is visible on signs, including “うる” (Uru) and “978” on a sign to the left, and “100%” on a sign to the right. The iconic red, yellow, and blue striped logo of 7-Eleven is visible on the awning.
+
+
+
+=== shorts08_cut5_vlm.txt ===
+1) Yes — a small printed receipt with Japanese text and a QR code is visible on the counter. The cash register has a red sticker with Japanese text. The brand name “NEC” is visible on the cash register.
+
+
+
+=== shorts08_cut6_vlm.txt ===
+1) Yes — the word "Shortss" is overlaid in large white letters in the center. Japanese characters are visible on shelves and signage inside the store, but not legible.
+
+
+
+=== shorts08_cut7_vlm.txt ===
+1) Yes — Chinese characters are visible on signs and a small sign on the counter, but no English text, numbers, or logos.
+
+
+
+=== shorts08_cut8_vlm.txt ===
+1) Yes. Readable Japanese text on signs: “カリー専門店” (Curry Specialty Shop), “赤丸カリー” (Akamaru Curry), “お好み焼き” (Okonomiyaki), “寒天” (Kanten), “お好み焼き” (Okonomiyaki), “カレー” (Curry), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー専門店” (Curry Specialty Shop), “カレー專門店” (Curry Specialty 

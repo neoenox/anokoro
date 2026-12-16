@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes, the child’s arms, legs, and hands are anatomically connected and physically plausible.  \n2) No, the child is not passing through or intersecting with the bars; their body is correctly positioned on and gripping the bars.  \n3) No, there are no extra limbs, fused fingers, distorted face, or melted textures.  \n4) No readable text, logos, or clearly modern objects are visible.",
+  "tokens": 88,
+  "seconds": 8.125
+ }
+]

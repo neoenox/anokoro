@@ -1,0 +1,7 @@
+[
+ {
+  "text": "There is no child visible in the image. Therefore, none of the questions about the child's body, interaction with equipment, or anomalies can be answered. The image shows a playground and a house at dusk.",
+  "tokens": 43,
+  "seconds": 3.7339999999967404
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) Scene: A young person in a school uniform (white short-sleeved shirt, navy pleated skirt, white knee-high socks, black Mary Jane shoes) with a tan leather backpack stands outside a candy shop. The shop has glass jars and trays of colorful candies. In the background, a row of blue bicycles lines a street. The lighting suggests late afternoon or early evening. The person is looking down at the candies.\n\n3) No clearly modern objects are visible.\n\n4) No physical damage or distortion is visible.",
+  "tokens": 130,
+  "seconds": 12.531000000002678
+ }
+]

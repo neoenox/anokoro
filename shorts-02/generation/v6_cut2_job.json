@@ -1,0 +1,164 @@
+{
+  "id": "j09a377c47270",
+  "kind": "generate",
+  "status": "succeeded",
+  "label": "short2_v6_cut2",
+  "project": null,
+  "take": null,
+  "client": null,
+  "created_at": "2026-12-03T06:31:53Z",
+  "started_at": "2026-12-03T06:31:54Z",
+  "finished_at": "2026-12-03T06:40:46Z",
+  "depends_on": [],
+  "poll_after_ms": null,
+  "chain_id": "c-c79bf9675124",
+  "cancel_requested": false,
+  "attempt": 1,
+  "progress": {
+    "phase": "complete",
+    "fraction": 1.0
+  },
+  "result": {
+    "chain_id": "c-c79bf9675124",
+    "output_state": "done",
+    "output_blocks": 1,
+    "report_id": "ad9ba28510c34afea98283c474c16ebf",
+    "blocks": [
+      {
+        "id": "b1",
+        "index": 1,
+        "state": "done",
+        "library_id": "2026-12-03/40a59aff585d4354b79bc29453eefd8c",
+        "report_id": "ad9ba28510c34afea98283c474c16ebf",
+        "video": {
+          "file": "FreeVideo/2026-12-03/40a59aff585d4354b79bc29453eefd8c/video.mp4",
+          "url": "/freevideo/agent/v1/library/2026-12-03/40a59aff585d4354b79bc29453eefd8c/file"
+        }
+      }
+    ],
+    "video": {
+      "file": "FreeVideo/2026-12-03/40a59aff585d4354b79bc29453eefd8c/video.mp4",
+      "url": "/freevideo/agent/v1/library/2026-12-03/40a59aff585d4354b79bc29453eefd8c/file"
+    },
+    "library_id": "2026-12-03/40a59aff585d4354b79bc29453eefd8c",
+    "width": 544,
+    "height": 960,
+    "frames": 124,
+    "seconds": 5.166666666666667,
+    "seed": 2026120702,
+    "preview": false,
+    "reused": false,
+    "request_seconds": 522.1522798000005,
+    "sample_seconds": 260.9956717999994,
+    "vram_peak_bytes": 5068816384,
+    "reference_trims": []
+  },
+  "spec": {
+    "kind": "generate",
+    "label": "short2_v6_cut2",
+    "force_regenerate": false,
+    "prompt": "Cinematic photorealistic vertical video. The empty Japanese shopping arcade from the first frame stays exactly the same: arched translucent roof, steel columns, tiled floor, bicycles on the left, plain shutters. A Japanese woman in a mid-1980s modest summer dress enters from the far end and walks slowly toward the camera at mid-distance, carrying a plain plastic shopping basket. Fixed eye-level camera, no camera movement. Soft summer afternoon light. No text, no letters, no signs, no banners, no price tags, no logos, no watermarks. No narration, no dialogue.",
+    "width": 544,
+    "height": 960,
+    "seconds": 5.0,
+    "seed_random": false,
+    "seed": 2026120702,
+    "preview": false,
+    "media": {
+      "first": {
+        "file": "freevideo-image/image-20261203-150259-01.jpg"
+      }
+    },
+    "quality": "light",
+    "two_pass": true,
+    "base_steps": 8,
+    "refine_steps": 3,
+    "task": "i2va",
+    "loras": [],
+    "single_max_frames": 855,
+    "frames": 124,
+    "output_seconds": 5.166666666666667
+  },
+  "job": {
+    "id": "j09a377c47270",
+    "kind": "generate",
+    "status": "succeeded",
+    "label": "short2_v6_cut2",
+    "project": null,
+    "take": null,
+    "client": null,
+    "created_at": "2026-12-03T06:31:53Z",
+    "started_at": "2026-12-03T06:31:54Z",
+    "finished_at": "2026-12-03T06:40:46Z",
+    "depends_on": [],
+    "poll_after_ms": null,
+    "chain_id": "c-c79bf9675124",
+    "cancel_requested": false,
+    "attempt": 1,
+    "progress": {
+      "phase": "complete",
+      "fraction": 1.0
+    },
+    "result": {
+      "chain_id": "c-c79bf9675124",
+      "output_state": "done",
+      "output_blocks": 1,
+      "report_id": "ad9ba28510c34afea98283c474c16ebf",
+      "blocks": [
+        {
+          "id": "b1",
+          "index": 1,
+          "state": "done",
+          "library_id": "2026-12-03/40a59aff585d4354b79bc29453eefd8c",
+          "report_id": "ad9ba28510c34afea98283c474c16ebf",
+          "video": {
+            "file": "FreeVideo/2026-12-03/40a59aff585d4354b79bc29453eefd8c/video.mp4",
+            "url": "/freevideo/agent/v1/library/2026-12-03/40a59aff585d4354b79bc29453eefd8c/file"
+          }
+        }
+      ],
+      "video": {
+        "file": "FreeVideo/2026-12-03/40a59aff585d4354b79bc29453eefd8c/video.mp4",
+        "url": "/freevideo/agent/v1/library/2026-12-03/40a59aff585d4354b79bc29453eefd8c/file"
+      },
+      "library_id": "2026-12-03/40a59aff585d4354b79bc29453eefd8c",
+      "width": 544,
+      "height": 960,
+      "frames": 124,
+      "seconds": 5.166666666666667,
+      "seed": 2026120702,
+      "preview": false,
+      "reused": false,
+      "request_seconds": 522.1522798000005,
+      "sample_seconds": 260.9956717999994,
+      "vram_peak_bytes": 5068816384,
+      "reference_trims": []
+    },
+    "spec": {
+      "kind": "generate",
+      "label": "short2_v6_cut2",
+      "force_regenerate": false,
+      "prompt": "Cinematic photorealistic vertical video. The empty Japanese shopping arcade from the first frame stays exactly the same: arched translucent roof, steel columns, tiled floor, bicycles on the left, plain shutters. A Japanese woman in a mid-1980s modest summer dress enters from the far end and walks slowly toward the camera at mid-distance, carrying a plain plastic shopping basket. Fixed eye-level camera, no camera movement. Soft summer afternoon light. No text, no letters, no signs, no banners, no price tags, no logos, no watermarks. No narration, no dialogue.",
+      "width": 544,
+      "height": 960,
+      "seconds": 5.0,
+      "seed_random": false,
+      "seed": 2026120702,
+      "preview": false,
+      "media": {
+        "first": {
+          "file": "freevideo-image/image-20261203-150259-01.jpg"
+        }
+      },
+      "quality": "light",
+      "two_pass": true,
+      "base_steps": 8,
+      "refine_steps": 3,
+      "task": "i2va",
+      "loras": [],
+      "single_max_frames": 855,
+      "frames": 124,
+      "output_seconds": 5.166666666666667
+    }
+  }
+}

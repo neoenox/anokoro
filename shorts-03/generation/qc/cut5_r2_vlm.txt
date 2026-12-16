@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the vending machine has a logo with “Coca-Cola” visible on its lower display panel. The brand name is partially legible as “Coca-Cola” in red script, though not fully clear.\n\n2) The vending machine is a modern digital model, not an older 1990s push-button type. It has a glass front with illuminated product displays, a digital keypad, and a touch screen or display panel for selection. The “Coca-Cola” logo is visible on the lower panel.\n\n3) The scene is outdoors on a sidewalk next to a building, with trees lining the street. It appears to be late afternoon or early evening, judging by the warm, soft lighting. The person is a child wearing a white short-sleeved shirt, a navy blue skirt, white socks, and white shoes, with a navy blue backpack.\n\n4) There are no smartphones, tablets, or digital signage visible. The vending machine appears functional and undamaged. No distortion or broken parts are visible.",
+  "tokens": 209,
+  "seconds": 17.75
+ }
+]

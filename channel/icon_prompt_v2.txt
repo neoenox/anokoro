@@ -1,0 +1,14 @@
+YouTubeチャンネル「あのころ。」用アイコン（正方形 1:1 / 800px以上）の生成プロンプト
+
+■ 日本語プロンプト
+1985年ごろの日本の団地の居間を、静かな写実的な写真として描く。焦点は低い木の座卓の上に置かれた小さな麦茶のグラスと丸いコースター。背後は白いレースカーテンと、窓の外のコンクリートの団地・ベランダに干された洗濯物。午後の柔らかい自然光、浅い被写界深度、控えめなアンバーとグレーブルーの色調、軽い35mmフィルムの粒子。被写体は中央に1つだけ、構図は最小限で余白を十分に取り、円形にクロップしても中心が破綻しない。上質なエディトリアル写真のような、すっきりと洗練された仕上がり。
+
+文字・ロゴ・透かし・人物・手・キャプション・フレーム・コラージュは一切入れない。
+
+■ English prompt (copy/paste)
+Square 1:1 YouTube channel avatar for a Japanese nostalgia channel. Minimal, refined cinematic still life: a small glass of iced mugicha barley tea on a round coaster on a low wooden chabudai table, a white lace curtain and a softly out-of-focus 1985 Japanese danchi apartment window with laundry on the balcony behind it. Warm late-afternoon daylight, shallow depth of field, restrained amber and muted grey-blue palette, subtle 35mm film grain. One clear focal subject centered with generous negative space; must remain legible when cropped to a circle and shown at 48px. Premium editorial photography, calm and sophisticated, not busy, not glossy.
+
+NO text, NO letters, NO Japanese characters, NO logo, NO watermark, NO people, NO hands, NO captions, NO border, NO collage, no neon, no oversaturation, no heavy vignette.
+
+■ Negative prompt (共通)
+text, letters, Japanese characters, title, caption, subtitle, logo, watermark, signature, people, face, hands, clutter, neon, glossy plastic, oversaturated colors, dark vignette, heavy blur, distorted perspective, UI, border, low resolution, AI artifacts

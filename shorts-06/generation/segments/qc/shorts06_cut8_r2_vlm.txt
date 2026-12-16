@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a quiet residential street at dusk. A two-story Japanese-style house with a tiled roof and wooden fence is visible. A streetlamp emits a warm glow, illuminating a small tree and a low concrete wall with a yellow-and-black striped base. No clothing, bags, or shops are visible.\n\n3) No clearly modern objects such as smartphones, tablets, digital signage, or touchscreen devices are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 122,
+  "seconds": 9.40700000000652
+ }
+]

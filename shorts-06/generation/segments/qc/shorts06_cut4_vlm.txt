@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — the blue sign above the phone booth has Japanese characters: “親愛の電話” (which translates to “Dear’s Telephone” or “Family’s Telephone” — likely a local service name). The red mailbox has a white Japanese character “郵” (mail).\n\n2) Scene: A quiet street corner in Japan, with traditional houses, a lamppost, and a red mailbox. The man stands beside a blue and white public payphone booth. He wears a white short-sleeved shirt, beige shorts, white socks, and brown sandals. He has a black lanyard or strap around his waist, possibly holding a small bag or ID.\n\n3) Yes — he is holding a black smartphone in his hands. The payphone is a classic analog model with a rotary dial and a handset.\n\n4) No — the scene is clean and intact. The phone booth, mailbox, and surrounding structures show no visible damage or distortion.",
+  "tokens": 194,
+  "seconds": 17.45400000002701
+ }
+]

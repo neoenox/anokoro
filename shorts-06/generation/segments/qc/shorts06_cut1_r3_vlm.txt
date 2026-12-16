@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a quiet residential street in Japan, with traditional-style houses featuring tiled roofs and wooden accents. A single orange and white cat is walking on the sidewalk. There are no visible people, clothing, bags, or shops.\n\n3) No clearly modern objects such as smartphones, tablets, cars, digital signage, or touchscreens are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 108,
+  "seconds": 14.937999999965541
+ }
+]

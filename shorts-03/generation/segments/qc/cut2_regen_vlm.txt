@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — “Youb Shrts” is visible as a watermark in the bottom right corner.\n\n2) The scene is a quiet street lined with tall trees and a multi-story building on the right. A young girl in a white shirt and dark skirt stands in the center of the road, facing the camera. She is wearing white socks and dark shoes. Behind her, a row of bicycles is parked on the left, and a small white van is parked further down the road. There are no visible bags or shops.\n\n3) No clearly modern objects are visible — the bicycles, van, and building appear vintage or standard for the setting.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 144,
+  "seconds": 12.73399999999674
+ }
+]

@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a small printed receipt with Japanese text and a QR code is visible on the counter. The cash register has a red sticker with Japanese text. The brand name “NEC” is visible on the cash register.\n\n2) The scene is a supermarket checkout counter. A person in a pink and white checkered shirt is at the counter, with their hands near a receipt and a small card. In the background, shelves with packaged goods and a cashier in a light blue uniform are visible. A gray cash register sits on the counter.\n\n3) No — there are no smartphones, tablets, or digital signage visible. The cash register is a traditional, non-touchscreen model.\n\n4) No — there are no visible signs of physical damage or distortion.",
+  "tokens": 154,
+  "seconds": 11.48399999999674
+ }
+]

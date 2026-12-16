@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — Japanese text is visible on signs, including “うる” (Uru) and “978” on a sign to the left, and “100%” on a sign to the right. The iconic red, yellow, and blue striped logo of 7-Eleven is visible on the awning.\n\n2) The scene is the storefront of a 7-Eleven convenience store at dusk. The store has glass doors and windows, revealing shelves stocked with goods. Outside, there are two magazine racks and a standing A-frame sign with Japanese text. No people, clothing, or bags are visible.\n\n3) No clearly modern digital objects like smartphones, tablets, or touchscreen kiosks are visible. The store’s signage and displays are traditional, non-digital.\n\n4) No physical damage or distortion is visible. The store and signage appear intact and well-maintained.",
+  "tokens": 186,
+  "seconds": 13.85899999999674
+ }
+]

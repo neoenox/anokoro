@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a child with short dark hair, wearing a white t-shirt and a blue denim skirt, sitting on a red cushioned mat on the floor. The child is studying at a wooden desk, holding a red pencil and looking at an open workbook. On the desk are a black cassette player and a silver and black stereo system (likely a turntable or CD player). To the left, a small wooden shelf holds stacked books. Behind the desk, a vintage CRT television is on, displaying a reflection of the child. A window with sheer curtains lets in soft natural light.\n\n3) No clearly modern objects are visible. The CRT television, cassette player, and stereo system are vintage electronics typical of the 1980s–1990s.\n\n4) No physically broken or distorted elements are visible. The child’s posture and the objects are normal and intact. There are no extra limbs, merged fingers, or floating objects.",
+  "tokens": 217,
+  "seconds": 16.23399999999674
+ }
+]

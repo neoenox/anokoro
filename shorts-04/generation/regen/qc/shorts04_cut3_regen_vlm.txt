@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a playground at sunset, with a child in a white polo shirt and shorts sitting barefoot on a wooden swing. Behind the swing is a sandbox with colorful toys. In the background, there are houses, a green fence, and trees. No bags or machines/shops are visible.\n\n3) No clearly modern objects such as smartphones, tablets, cars, digital signage, or touchscreens are visible.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 122,
+  "seconds": 8.938000000023749
+ }
+]

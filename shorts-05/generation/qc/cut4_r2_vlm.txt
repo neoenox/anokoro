@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene shows a child sitting at a wooden desk, writing on a paper with a pencil. The desk has a vintage CRT television behind the child, a stereo system (possibly a CD player or cassette deck) on a shelf to the left, and a stack of books or magazines on the shelf next to the TV. The child is wearing a light-colored t-shirt and blue shorts, with white sneakers. There is no computer, monitor, phone, or printer visible.\n\n3) No clearly modern objects are visible. The CRT television and stereo system are vintage, consistent with the 1980s–1990s era.\n\n4) There are no physically broken or distorted elements — no extra limbs, merged fingers, floating objects, or objects passing through the body. The scene appears normal and coherent.",
+  "tokens": 190,
+  "seconds": 14.625
+ }
+]

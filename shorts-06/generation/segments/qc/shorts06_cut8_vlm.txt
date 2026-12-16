@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) Yes — a blue sign on the left has Japanese characters (likely “ATM” or “自動販売機” — automatic vending machine) and a red circular sign with a white “no entry” symbol.\n\n2) The scene is a quiet Japanese street at dusk, with traditional-style houses, a red postbox, a gray ATM kiosk, and a streetlamp casting a warm glow. No people or clothing are visible. No bags or other personal items are visible.\n\n3) No clearly modern objects like smartphones, tablets, or digital signage are visible. The ATM kiosk is a standard, non-touchscreen model.\n\n4) No physical damage or distortion is visible in the frame.",
+  "tokens": 143,
+  "seconds": 26.68699999997625
+ }
+]

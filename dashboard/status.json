@@ -1,0 +1,245 @@
+{
+ "updated": "2026-12-06T21:38:29",
+ "jobs": [
+  {
+   "time": "2026-12-06T12:33:09Z",
+   "kind": "vlm",
+   "label": "qc_short3_cut7_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T12:28:05Z",
+   "kind": "vlm",
+   "label": "qc_short3_cut5_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T12:22:56Z",
+   "kind": "vlm",
+   "label": "qc_short3_cut3_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:59:35Z",
+   "kind": "vlm",
+   "label": "qc_short3_cut2_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:41:55Z",
+   "kind": "generate",
+   "label": "short3_cut7_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:41:50Z",
+   "kind": "generate",
+   "label": "short3_cut5_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:41:46Z",
+   "kind": "generate",
+   "label": "short3_cut3_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:41:42Z",
+   "kind": "generate",
+   "label": "short3_cut2_regen",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:40:54Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut5_r5",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:31:49Z",
+   "kind": "generate",
+   "label": "short6_cut5_r5",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:29:17Z",
+   "kind": "vlm",
+   "label": "qc_shorts03_cut2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:28:47Z",
+   "kind": "vlm",
+   "label": "qc_shorts03_cut5",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:18:08Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut5_r4",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:11:02Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut4_r4",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:04:29Z",
+   "kind": "generate",
+   "label": "short6_cut5_r4",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:04:28Z",
+   "kind": "generate",
+   "label": "short6_cut4_r4",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:03:44Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut6_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:03:08Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut5_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T11:02:30Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut4_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T10:33:54Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut1_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T10:24:13Z",
+   "kind": "generate",
+   "label": "short6_cut6_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T10:24:11Z",
+   "kind": "generate",
+   "label": "short6_cut5_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T10:24:11Z",
+   "kind": "generate",
+   "label": "short6_cut4_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T10:24:10Z",
+   "kind": "generate",
+   "label": "short6_cut1_r3",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:46:33Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut8_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:45:56Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut6_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:45:15Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut5_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:44:39Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut4_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:44:04Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut2_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:07:56Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut1_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:51Z",
+   "kind": "generate",
+   "label": "short6_cut8_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:51Z",
+   "kind": "generate",
+   "label": "short6_cut6_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:50Z",
+   "kind": "generate",
+   "label": "short6_cut5_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:50Z",
+   "kind": "generate",
+   "label": "short6_cut4_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:49Z",
+   "kind": "generate",
+   "label": "short6_cut2_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T09:00:49Z",
+   "kind": "generate",
+   "label": "short6_cut1_r2",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T08:50:03Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut8",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T08:40:25Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut7",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T08:36:49Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut6",
+   "status": "succeeded"
+  },
+  {
+   "time": "2026-12-06T08:33:13Z",
+   "kind": "vlm",
+   "label": "qc_short6_cut5",
+   "status": "succeeded"
+  }
+ ]
+}

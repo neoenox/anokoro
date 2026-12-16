@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit Japanese-style bedroom at dusk, with a wooden desk positioned under a window. On the desk: an open book, a white desk lamp, a cup holding pens, and stacks of books on shelves. No computer, monitor, phone, or printer is visible.\n\n3) No clearly modern objects are present; the desk lamp, books, and furniture are traditional and non-digital.\n\n4) No physical damage, extra limbs, merged fingers, floating objects, or objects passing through bodies are visible.",
+  "tokens": 131,
+  "seconds": 10.062999999994645
+ }
+]

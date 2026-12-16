@@ -1,0 +1,7 @@
+[
+ {
+  "text": "1) No readable text, letters, numbers, signs, logos, brand names, or watermarks are visible.\n\n2) The scene is a warmly lit home office with a child sitting at a wooden desk. The child wears a white t-shirt and blue jeans with white socks. On the desk: a CRT monitor (with a silver frame), a white keyboard, a white printer to the left, and a black router with four antennas on a shelf above the monitor. A bookshelf with books is behind the monitor, and a framed calligraphy piece hangs on the wall.\n\n3) The monitor is a CRT (cathode-ray tube) type, typical of the 1990s. There is no smartphone, tablet, or laptop visible. The printer is a traditional dot-matrix or inkjet model, not a modern wireless printer. The router is a black, older model with four antennas.\n\n4) No objects are physically broken or distorted. There are no extra limbs, merged fingers, or floating objects. The child’s posture and the objects are normal and stable.",
+  "tokens": 219,
+  "seconds": 16.094000000011874
+ }
+]
